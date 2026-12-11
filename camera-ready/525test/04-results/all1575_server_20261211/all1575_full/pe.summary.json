@@ -1,0 +1,8 @@
+{
+  "metric": "pe",
+  "samples": 1574,
+  "mean_of_max_scores": 0.16145834030424927,
+  "elapsed_seconds_this_invocation": 1616.0849085049995,
+  "peak_allocated_mib": 13862.60986328125,
+  "config_signature": "033356f076b83e77bd5d93f8bc46cd842e1787e574f045d2a71f4d021062a0d2"
+}

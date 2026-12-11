@@ -1,0 +1,31 @@
+{
+  "started": 1796907757.1925068,
+  "stages": {
+    "structure": {
+      "status": "completed",
+      "done": 264,
+      "total": 264,
+      "start": 1796907757.1925068,
+      "pid": 11040,
+      "log": "D:\\BrickMore\\camera-ready\\525test\\04-results\\paired_local_20261210\\structure.log",
+      "heartbeat": 1796907776.1447067,
+      "sample_id": "bricknet__ST2B-vessel-03-C4-S42__raw_collision_on",
+      "exit_code": 0,
+      "end": 1796907777.5609667
+    },
+    "render": {
+      "status": "completed",
+      "done": 2112,
+      "total": 2112,
+      "start": 1796907777.5629585,
+      "pid": 11040,
+      "log": "D:\\BrickMore\\camera-ready\\525test\\04-results\\paired_local_20261210\\render.log",
+      "sample_id": "bricknet__ST2B-vessel-03-C4-S42__raw_collision_on view 8/8",
+      "heartbeat": 1796907857.837319,
+      "exit_code": 0,
+      "end": 1796907857.8385487
+    }
+  },
+  "current_stage": "finished",
+  "finished": 1796907857.8540814
+}

@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Copy to environment.local.sh only when the server's existing paths are not detected.
+# export GPU_PYTHON=/mnt/brickmore-data/brickmore-jrd-20261025/runtime/envs/paper/bin/python
+# export GEN_PYTHON="$GPU_PYTHON"
+# export CPU_PYTHON="$GPU_PYTHON"
+# export RENDER_PYTHON=/mnt/brickmore-data/brickmore-jrd-20261025/runtime/envs/render630/bin/python
+# export HF_HOME=/mnt/brickmore-data/brickmore-jrd-20261025/runtime/cache/huggingface
+# export LLAMA_SERVER=/path/to/b12359/llama-server
+# export FORMA_GGUF=/path/to/brickmore-bf16.gguf
+# export GRB_LICENSE_FILE=/path/to/gurobi.lic
+# export BRICKGPT_BASE=/path/to/models--meta-llama--Llama-3.2-1B-Instruct/snapshots/9213176726f574b556790deb65791e0c5aa438b6

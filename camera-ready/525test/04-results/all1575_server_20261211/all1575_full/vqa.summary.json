@@ -1,0 +1,8 @@
+{
+  "metric": "vqa",
+  "samples": 1574,
+  "mean_of_max_scores": 0.3140028472655567,
+  "elapsed_seconds_this_invocation": 2534.4901590260006,
+  "peak_allocated_mib": 15960.03125,
+  "config_signature": "f73c8781cc26728c2e6ce30255bd5e8e9dfacd4184147e4d426094c12d31af9f"
+}

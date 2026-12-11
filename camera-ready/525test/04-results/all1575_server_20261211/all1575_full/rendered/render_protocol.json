@@ -1,0 +1,26 @@
+{
+  "input_sha256": "b87e8218d25d02aaa392e224d0eaaabf64b837648195ac047ece868b524f32ec",
+  "source_sha256": "f2057666c2d093fead58f41dc63d70769936286cf7323f0b4dd0183f3521bd9b",
+  "catalog_sha256": "fe91c00bb583ee10f95face7e324796454a9b3a39170eca2eca3613411549f47",
+  "size": 512,
+  "views": 8,
+  "elevation_deg": 25,
+  "azimuth_deg": [
+    0,
+    45,
+    90,
+    135,
+    180,
+    225,
+    270,
+    315
+  ],
+  "projection": "orthographic bounding-sphere fit",
+  "material": "uniform yellow for all systems",
+  "geometry": "official original inset part surfaces, adapted renderer; no color-accuracy claim",
+  "background": [
+    246,
+    246,
+    246
+  ]
+}

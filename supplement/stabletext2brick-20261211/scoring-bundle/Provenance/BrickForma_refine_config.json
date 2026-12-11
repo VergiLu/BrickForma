@@ -1,0 +1,12 @@
+{
+  "algorithm": "comparison_525_exact_cover_single_stud_flow_v1",
+  "algorithm_sha256": "503fee01bb3a8f2cac52dcceb3123fcbfb13e6e1231ec7cf9549fcfd4ee671d4",
+  "tiers_seconds": [
+    12,
+    60,
+    180
+  ],
+  "manifest_sha256": "9516465f5a41eda3ddfd0b3ef1e4a3e74f0d5f624b370f4807c8d0a1f03db1b7",
+  "input": "BrickForma/raw_model.ldr",
+  "scores_input": "only refined_ldr; failures must be reported separately"
+}

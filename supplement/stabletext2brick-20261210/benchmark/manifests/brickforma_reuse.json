@@ -1,0 +1,477 @@
+{
+  "ST2B-basket-03-C5-S42": {
+    "generation.json": "5f73632b6429dfddefdae884edbd6d951426e85fa02bf34f48d0a5aa51e75104",
+    "raw.txt": "7068b95efd5c92cd45abdcfc19122a160ebcef6e188b3fa422195e2e1c5e4495",
+    "raw_model.ldr": "02be5f47046095ee7696760f3fb40a23936bcf1827068d9222a402abb3843584"
+  },
+  "ST2B-bed-01-C2-S42": {
+    "generation.json": "9a26982b3aa89334c75a693a32f8c7e5131192b7b08018b917cf35dc35857966",
+    "raw.txt": "ca5db24cd045473836ed6a125ee1f84d2b2837a55ab543f1e19695ae67a40741",
+    "raw_model.ldr": "a0c98ea341791017c135ff932e57015d7b3b3ff7b51c76f4f5c0499e7a307e11"
+  },
+  "ST2B-bed-02-C1-S42": {
+    "generation.json": "d05c181791dc6608a330ae0244572b0f2e7aa9a4ff16d82a621e3c69a4b5b869",
+    "raw.txt": "4f5e317454a15a59184106dd00a193b0fa87dc6135dbfab92ee8f5266478849b",
+    "raw_model.ldr": "c0f41d0a2190fa2ab3a64178ad0234a4acb6818d44b20c69e7aabb8c73bedf7e"
+  },
+  "ST2B-bed-03-C2-S42": {
+    "generation.json": "d3b9d260995f4c8255da117cd30020d83ac0dc7d168ec75fda823693aa55cde9",
+    "raw.txt": "a898b98b2ae6da8f373716ce8a48df4fe9678794d98f2d227b6d81b542285dbc",
+    "raw_model.ldr": "e9f14ba5dae6d96bda5a2cd083c254b4b07f8f3f729b516bd7276ac127e2405b"
+  },
+  "ST2B-bed-04-C1-S42": {
+    "generation.json": "ab4f74774bff0d57b7e2e297a9fc71005cc74a6e12a6e729fec21ce746978b9a",
+    "raw.txt": "73a6b428d46d02d99d064d1d6b6e9559d95df6cbc676cf74b734015868be3a44",
+    "raw_model.ldr": "26b5250624c9037c6a4dc808f6ef3b7037f45326fe9de1a43751ea2d2130e1f0"
+  },
+  "ST2B-bed-05-C4-S42": {
+    "generation.json": "eb8f20fa1b63742a8709408f2e71fdcec64cae9981cfb365df5241318b1f6e1b",
+    "raw.txt": "89f3ed5070a501acd4ffcb8ddb939278dacae910b6929bc6780f21aeb65d640d",
+    "raw_model.ldr": "b0314ed3dac9244e2061687acf17ac4307757f46284cfeff18ccc0b904b52094"
+  },
+  "ST2B-bench-01-C1-S42": {
+    "generation.json": "712041cea49b65daa8eb7981afead2a881db4982934cd9656271986a7e4a7466",
+    "raw.txt": "6e10d45c7dc63292310a1565cb808fb99de93467cbcd3df9cccf354de384d86d",
+    "raw_model.ldr": "899614f554e045734de3582d9ad5388247183c26dadf061508dd7ffa06b6107c"
+  },
+  "ST2B-bench-02-C5-S42": {
+    "generation.json": "19b756148dd3c78e7aed61e77839540ca83941db73f221e2730626c28022cce8",
+    "raw.txt": "96d32fa6e3a6b6d5a0142b079546fcffed022bc58a15138bfea32b7546393aa1",
+    "raw_model.ldr": "9d90160f9f5824151a6f4976e4c355d556a46d2e77450fe97863fd6564d01202"
+  },
+  "ST2B-bench-03-C2-S42": {
+    "generation.json": "6871bce4fb3d91219196d3e6d04fac5a51cf8f9065a8692aa2158dcec263d64a",
+    "raw.txt": "9f144c675e59e1c0767ebe44f90eb6a72bf62d90c7cb4e570750dcf47452426a",
+    "raw_model.ldr": "3f2f8940dbb6f187645a822c7159c6d59f0c56344141da99b4d24e1b74021dbc"
+  },
+  "ST2B-bench-04-C3-S42": {
+    "generation.json": "68f24bddf4dbec78c06b50506dfe6e4d87113ac022aa240cb726737774f33532",
+    "raw.txt": "e62f32cdceaae8a968a7d872e2065aed92d16b4a0bbc2df15e058700f9dfdc8a",
+    "raw_model.ldr": "6a8cc21d044bc3ef448b1ff9d61b853303ef724b11b3f34d40c8e651f74d1072"
+  },
+  "ST2B-bench-05-C1-S42": {
+    "generation.json": "b26b5e79f970815a6facf143bbf84d60eb8a54d9b73711147e04de46ec1cd010",
+    "raw.txt": "45c7794d43e541d916088d1c0a1370856efd0b2d88a1dadeac713c3972eabe4e",
+    "raw_model.ldr": "d605fa945ab94f37b9e0ef5a0caad6e0dd612b845f8fefba9b9ac2930c8b3594"
+  },
+  "ST2B-birdhouse-01-C1-S42": {
+    "generation.json": "87ce7c067332a79e2f58b907cde77e1ab735f80e0a8af2bfbe50fda232914b4a",
+    "raw.txt": "6ec1334b18534bc5d08c92246bd65b4673f1389fb17c67a79281856597fd1445",
+    "raw_model.ldr": "9b184f2b71e8653c543098293e72a90cceae2f7c04fe81b4d8a0d8f844f85df6"
+  },
+  "ST2B-birdhouse-03-C4-S42": {
+    "generation.json": "e0ba49cec116bbad56b91311cd11824d8042a3dc4467c5d41e11e2a94fb85325",
+    "raw.txt": "fe8ab91f97ea840ccb07a67272227de0085abc7da37093aa993fb930d6218977",
+    "raw_model.ldr": "e17a6c7c5bcc268fffa6ebf8b0dc237a31169f0e9869d34f7285fea5e771fe12"
+  },
+  "ST2B-birdhouse-04-C2-S42": {
+    "generation.json": "d3a3b3d734863d7a40e603c2dde95d61bf12ac8bd86b922e7a3035b16105f4fd",
+    "raw.txt": "825600121213180b53d3f2f71cf5dff402a436c98a447356c5ddb8f85ca5ed62",
+    "raw_model.ldr": "4ce34eacb14fc8ab40e9e8afc73ebc3727bf436086bab64304bf57d426f777dc"
+  },
+  "ST2B-birdhouse-05-C3-S42": {
+    "generation.json": "4a4cd38e0cf52858fe5e4c6aa1e5315d7ffc5937b6097233b51f2c3ea96ff5e0",
+    "raw.txt": "21e855e148bf74c22a4403da87129a664daf67e2c776ff078c72e72a83ac73ed",
+    "raw_model.ldr": "c1a193b6dea194d3348a53dd3be486bc452144918f9057df6b347535337e5a07"
+  },
+  "ST2B-bookshelf-01-C4-S42": {
+    "generation.json": "18f825b808b510abb30f15b243982d1bd9e505624f12ed19c577af99212cb3dc",
+    "raw.txt": "99973131c87076f95c650228fbe90437ed17f06056b58319032a66de52d77992",
+    "raw_model.ldr": "6a0f8c0bf102ab2d7a0dc1e071f2401b035365b7ecb2572b61f8f637985e907a"
+  },
+  "ST2B-bookshelf-02-C4-S42": {
+    "generation.json": "a1397ea65d61da73f443201ef29cb1fb78da9b0202a543727a66e710b78311a2",
+    "raw.txt": "040a1d0ea0c872ed68abfe3ff9343ee71bd7b1a620f74acfe25bf3bfa6b52425",
+    "raw_model.ldr": "0984b4b529fd77e098fda44a8f750d435cc4bffff1a79382fe357113a4c66313"
+  },
+  "ST2B-bookshelf-03-C1-S42": {
+    "generation.json": "167b6ddb26a1c38abf38efda1c095c665c2534a54317bb6c5fa2f041d2417fbf",
+    "raw.txt": "a15398adfc8a7b1f47a39ed02d00e1aa0cade049da2911a345f1cd941441ea38",
+    "raw_model.ldr": "d769c301ff9cc568278f35bcaa5294d315214027605c8d9a1c266645bcc286ff"
+  },
+  "ST2B-bookshelf-05-C1-S42": {
+    "generation.json": "2147af3db5deb14cb0f27faa493f4956be48adeafe2e31cbcea3d9e983c09d3b",
+    "raw.txt": "7d1687b87e7b46e163cbe0278fbe103a3e3b4b6f699f47ee20affec6dc020601",
+    "raw_model.ldr": "ec409125198e94e99b9fc399b2ca1c5c100ab0f9d9b23b094898e7b9cc2378b7"
+  },
+  "ST2B-bottle-01-C4-S42": {
+    "generation.json": "d35c1e7cab3c39e4e140c2e30ecb234e08a5da187393c29a6fad678fdbb30d4d",
+    "raw.txt": "f7ff113cddfc3d2d91fcbd0ce0de3765d23ac0b4497da8f0b65baa0db9f23249",
+    "raw_model.ldr": "dd8ae6b4e8012e48ebbd9a5b20d9c24bb49fd5fb190675e2dae7595db6458e00"
+  },
+  "ST2B-bottle-02-C2-S42": {
+    "generation.json": "14fbd5c4329f868d24453c3c3314b33749b899130716cbba831246cb6cb70da0",
+    "raw.txt": "585f10203d3001383c6dffbd266aa5c4ae1ce52ec590dd8dd25f4ddee6cc8ac0",
+    "raw_model.ldr": "e604736d0d72630fd6e6affd486539183708fd9736e5c2ba399698237f2d93e8"
+  },
+  "ST2B-bottle-04-C1-S42": {
+    "generation.json": "8a9d3a5aec14ee41a52031ccdef6a70cc6e654ba91c333a016dcbf39d83102a3",
+    "raw.txt": "4fcd6c6b2485766268bf9154aa20bd0fd6785fa1a4a6afbf228b538d55be6563",
+    "raw_model.ldr": "6526f7b67f24e457c7f5cac236ec27e283066dbba975c63b0bbaffdf3e817a24"
+  },
+  "ST2B-bottle-05-C2-S42": {
+    "generation.json": "0c9cdf007014008f0d952b20899a3e4e9990f5193d1b2fb6f5fe8e08340608f2",
+    "raw.txt": "50a84f179be3a7afeb9e731a9a0916bb05cc5fa629353b0c23d2ebb0d2d6a20a",
+    "raw_model.ldr": "fcd43ac174a75d1a335b62b5320d141757c08fce39cb0df57569c60e9acbfcd3"
+  },
+  "ST2B-bowl-01-C5-S42": {
+    "generation.json": "6af95750c5ce20b929c85b01320f3c0d9336009ce6254525b9c45b597974631f",
+    "raw.txt": "724fe184011a2c9e85e5c79938281a92f55ae0219884fbffa51af71ddf168d22",
+    "raw_model.ldr": "668a3df915c30cebcfa78eec6e5e358f30de3193f8247403d2509783f9ca22dd"
+  },
+  "ST2B-bowl-02-C5-S42": {
+    "generation.json": "e192d7d58762e400e338705b543779f8907461e9376410597f2e407a0bc4a223",
+    "raw.txt": "1b7c127a675cae057d2830f9ea6166684f048387253ac7316dbc52fad8905ab0",
+    "raw_model.ldr": "767a6cd93789c269386d2f3b6f2de408390134e7ef510e016a64081b02274379"
+  },
+  "ST2B-bowl-03-C5-S42": {
+    "generation.json": "14bed5d92f875e19d21270c5730cb1f76ed9ed62d71cec84e98b46901c855443",
+    "raw.txt": "1a3097dcf3fc847d534d4f9b99839d7c502f40876b0d420960c643668397848d",
+    "raw_model.ldr": "81c9223c4943cfd57e93e651343f1e6cb3b0aad6364102f8394d1ea12991bb25"
+  },
+  "ST2B-bowl-04-C1-S42": {
+    "generation.json": "d10361546cffa2f98dffe33890b779c7b0e1c758ffd86d5f0f6fc85d984c99a8",
+    "raw.txt": "ef98e4862cb43b381f1025442ef2d8647724bae44271d149d7185a563e0ddc24",
+    "raw_model.ldr": "929ccb9a741b94b0d7abdb88a682fbc2da8fe5d42131f9bfe07087a1fbfcba9c"
+  },
+  "ST2B-bowl-05-C3-S42": {
+    "generation.json": "16a723ba17d71801f8d522e022ac53f61012b9eabd3ddb533fa199d2fde7b9ce",
+    "raw.txt": "3e3db656a6c53fd63eee78769ba9f4710881a7c48781b291d86def18af7ee0d4",
+    "raw_model.ldr": "cc673c0b04834d469da707f7555b97f7cfb00987d1f28f40dc4e18d1d1a59f53"
+  },
+  "ST2B-bus-01-C5-S42": {
+    "generation.json": "9ced5651db4a64b99fee577dcbcb79df58792784334a2a88468ac6e0b90da919",
+    "raw.txt": "c4d3a7c9cc90a02bc975bbfeb2490ae111b9d1346ba70c815e4ec4781e1a5fcd",
+    "raw_model.ldr": "f2bfe7d39d15072eed5ada6969d7d082bee7f32b7dcdae5f36cdc2e643844fcb"
+  },
+  "ST2B-bus-02-C1-S42": {
+    "generation.json": "7365cff4aac10408113820a40ebdded0fb9bb46912c2f416d770d16b51c438e8",
+    "raw.txt": "30d1611ec3fe1ea4001a42958489ca630f9903093cb6e0addaa8740cd5f72c5d",
+    "raw_model.ldr": "c4827d741958e84c37f2641953100ec730f34e98c642fba5155dd59c733dfada"
+  },
+  "ST2B-bus-03-C2-S42": {
+    "generation.json": "fca259d5aa3b8669a43692820bc2b5d123bccc1c153cee668af85560930e8810",
+    "raw.txt": "91fcba7ee91bd64f03de60e87d8860dccc20764dd7a57df053e644925fadbed2",
+    "raw_model.ldr": "ccd269e44cc3c3e0994a9bfcb10df39ebe629dd8466b61c261235d6d88ec715a"
+  },
+  "ST2B-bus-04-C3-S42": {
+    "generation.json": "4bd7ddd9594a2f2308caa8a6ca277c4240849f000ee93e7c65417cc80036dc1a",
+    "raw.txt": "99ce3b38ab7c1ad70d3d94a5b3b5b1e467f4761c5db43d9b77e0b823db416a08",
+    "raw_model.ldr": "c773b4d04292a63e0d34760a9bf911848b68dee217269f48a004d2b3e7f96595"
+  },
+  "ST2B-bus-05-C4-S42": {
+    "generation.json": "1f4e5c31819876fa33753213ab1de31d62bbd5ec26815bfb2e144440f14f69b7",
+    "raw.txt": "6543e9bbe678e31330f062e0138496928a10313b94d3d2d3e4278a3742f9b0a3",
+    "raw_model.ldr": "dc495b2314722bcfd69e0cd5963ed155e62744a614dbf24e12d3e92ce530a88c"
+  },
+  "ST2B-camera-01-C5-S42": {
+    "generation.json": "4523ff83ca016d8b5384ecf84c4df2ce492afbfa40d29d0866cd84ec229bca3d",
+    "raw.txt": "388e98490b025a1ae2b5952025a57d9b93d17b4cab432aef44fda6af29ae73d7",
+    "raw_model.ldr": "45a0d9a8f70cdd6ade7416e36ba40c1e5553d42a839b30f2996663abf1eba78c"
+  },
+  "ST2B-camera-03-C4-S42": {
+    "generation.json": "4863da321c271048996b71fd8b0a6fc4b871c5ecdd11ec76f661e2a2d39af0f0",
+    "raw.txt": "3e464bbc1eb6bcd6f4540162fb4c946a47088d3bb32423e7c5cc03a3a16c53ff",
+    "raw_model.ldr": "16f39d886c3873549452c8a476a52ffee966ba4c8cf4ea80e0f67d67e7110be1"
+  },
+  "ST2B-camera-04-C1-S42": {
+    "generation.json": "4855c2dc1ec02d696dbf3fbac877229bd6c8433781232b609b1d55356ab9b59f",
+    "raw.txt": "6894674558721fb9b27a0da7c487fea699832dc62353c484ff8cb218960e7908",
+    "raw_model.ldr": "d39f112ad803fa0b5c7aebba14cb9cb767f5a7e7e96d09cc75e374f9a5e2bfeb"
+  },
+  "ST2B-camera-05-C4-S42": {
+    "generation.json": "8893ca4df6dd41e9b17cd8376ce6ae7cfa625caa23e8f6f48dbedb055882ffd5",
+    "raw.txt": "1ea430aa300c735ba898bf6a6fbc764935c062a77ba2d29a30cfa8cf177a19ff",
+    "raw_model.ldr": "f2c8e046ceed67d77bb67a8653a62a4054a962779641b16e0f5f9ede4106ba55"
+  },
+  "ST2B-car-01-C1-S42": {
+    "generation.json": "9ba9a15233e253b378cd686d047b6a34cd71a05888eb354e796e0e2261067e77",
+    "raw.txt": "45dff1a96a9613de537a8ca014398fab6437c358712dde4c0bea3e387269540d",
+    "raw_model.ldr": "62582c7cb3f825f8ce83f3c9a15a178da5f3ca88b46b6afa9ffc5b0b4b52cbab"
+  },
+  "ST2B-car-02-C3-S42": {
+    "generation.json": "11c1a94466ab09e4582e299d779273aec01fdfc27c319eebcf3306e38b7c12e2",
+    "raw.txt": "f4819fbc4bba3d2bf4f49f000f53cf1a50d94fd6e97ec5e0943afbad9652c127",
+    "raw_model.ldr": "cc272aeaae12937042fec5f88738c0789e8e5def7acd28992ca416899032114f"
+  },
+  "ST2B-car-03-C1-S42": {
+    "generation.json": "75c25d5d0cea4503cf98e38a1fcb8c0f5e35a1caac7f5bcafd83d26798c3232c",
+    "raw.txt": "e25c43feac8c6b1a2118b49c63e15ada0c25199c7d699d4248b6c29079a0c29c",
+    "raw_model.ldr": "d07c8b2e1b70afed600cd4d9c7e94bf888db87b5bdbd26f725e22cd4b9832ab6"
+  },
+  "ST2B-car-04-C3-S42": {
+    "generation.json": "06af73954a4ebb2c6430e7dcd973eca6345ebf8c096372fa7392d76215f2bf1f",
+    "raw.txt": "41d5f7191d3b7abb6d2fe5a2d851d8633072e4f18b26fad0c0c261c2faf6f4a1",
+    "raw_model.ldr": "dc1400f5976dfb4c50019387b4a29e46a484d2d6273f8715aedd5ce10ad5a2aa"
+  },
+  "ST2B-car-05-C5-S42": {
+    "generation.json": "b2e3855400daa5e6a42b0ce41e3d230c267142a022169ebe4f3c0064a7cc1622",
+    "raw.txt": "f1ae40d12f7919a6522a2514fed6fba80de13a91419144fec699a92dd11b49c0",
+    "raw_model.ldr": "e11d2ff8706a125d34eb1e4a65ea6f3320f418170c8aedb6ebac0e8d75ccc84b"
+  },
+  "ST2B-chair-01-C5-S42": {
+    "generation.json": "c268191aafc602f03a47992b90c2402c9b47eaa556be898953a4f792a0df2cdd",
+    "raw.txt": "65d56acc27b12eeedcc1bb46f41edcb5b799478eec613403242a14730cc4cb04",
+    "raw_model.ldr": "6379728dc04784a4ce8e557a134ebf91f3e0dae212fbbd5a9f4032df0b794eca"
+  },
+  "ST2B-chair-02-C2-S42": {
+    "generation.json": "d799914a5bf5518b4a751f2ea809a8e5b7db2a0196b13cd121c80e0065975a12",
+    "raw.txt": "7f2e8dfbe6b5f1fbc36e8c55046704bb47f2821fddf1e41f8623c208b1a2116b",
+    "raw_model.ldr": "97d8f2f4202b287a63f2c2152b078ddc0a9622ce277699baf42dec0f91b2f01a"
+  },
+  "ST2B-chair-03-C4-S42": {
+    "generation.json": "8dba74542aefe518c0037dd10ca06c3d63f337b226d01ba70f3bc2b45e85e92f",
+    "raw.txt": "5cf2e1b678d9a368563c26336bac18293d03af73f4538b2c5853f07a76ae14c5",
+    "raw_model.ldr": "730cd04144999ad0ab9751f77dda8a014d0819d5c4c0f109aabd0ba766fdad71"
+  },
+  "ST2B-chair-04-C5-S42": {
+    "generation.json": "a751052d918222a89c3da078fcfc136252758f4f517df584fb284e3f5c96dfc5",
+    "raw.txt": "bb1485e01ff62ef549cfefbcafab5a52223279f7776bffc0d5c1f24cf3d19fb5",
+    "raw_model.ldr": "87432faea09f3940425fd771c95ac9c142a15f1cbd185292a45688cbf928eefb"
+  },
+  "ST2B-chair-05-C2-S42": {
+    "generation.json": "313bcda807f9d398ad06f8f3dd25d9daab924124fc3853a583bee84ef2c54ab3",
+    "raw.txt": "2e4e34af0da77e894efa5bb9d134cc7f38e42b9e470a6f3256aaeb606bdbe014",
+    "raw_model.ldr": "631ce02312d6dd19a0357e489f8813f072b0ef717e5b6e519636c10d28219005"
+  },
+  "ST2B-guitar-01-C2-S42": {
+    "generation.json": "eaaddebc2b6f441cda68fb7cce57e09f1271cd9efa99010412d2cecb2522a1c6",
+    "raw.txt": "234595c64d6c3ca509dd0a6b3ce1944edabbcabf0fbf93b73dc8b4dae6550810",
+    "raw_model.ldr": "e669c14b4e7b2079ec3044a18a543bf680aaacad8c8961b462e5446ea927a75e"
+  },
+  "ST2B-guitar-02-C4-S42": {
+    "generation.json": "e3f8d3abc12b33d0e70e02884dcbda04f60b08387b8cb32d128ee8945a7cb7ff",
+    "raw.txt": "656a0686e8173fb4fd7f0ff63c0fd4a0d5992ea3992f9e10117d1593c7de572b",
+    "raw_model.ldr": "4552519d6f7a5201f47313e89516de02bbf6e07a3cd54c7f098fb1c7817649ee"
+  },
+  "ST2B-guitar-03-C4-S42": {
+    "generation.json": "81a478642c94c3695c49fa0a6ad98455d22a54cc80720f1fbc18da92ad4d01fa",
+    "raw.txt": "ebcc5cb230439fb18db96a947cc9475c8ca7c31ce41064bdd6880e2dba2f8ce0",
+    "raw_model.ldr": "0974406f753b8e2058ecbc22ad551c94b3f4e1a9a70d190e06fffec439377786"
+  },
+  "ST2B-guitar-05-C1-S42": {
+    "generation.json": "4ceee998333ad115969a7632409a4b739c5e9cb2311176482e88401a8f3a8908",
+    "raw.txt": "dde08b02e3bf8dc0942fb70f31634e5142f304e00083a0bff1bad42fe5c3c6ad",
+    "raw_model.ldr": "faa971252219efb7bdc66cbbb44244e8155f966b90333b782682a4ab43016fe5"
+  },
+  "ST2B-jar-01-C3-S42": {
+    "generation.json": "9a69b3af20821a873ce9106b94d69142e06b706ee951586dd0a974fb4cca8a00",
+    "raw.txt": "31ca295cf3cb1dcee8abfa54b4ca5268e8b22c1e3af9947d134d5fc361aa5a98",
+    "raw_model.ldr": "9948977a1049a86cf837a37e815e26b2ef837b673ce1bad377466ab165599992"
+  },
+  "ST2B-jar-02-C3-S42": {
+    "generation.json": "5984ddd9ef5f072dc8855b30ee6ca8c246e58e4ef7faf48a7c466d634f626aa4",
+    "raw.txt": "4a0057d5e60475b3e7a93b34bb7482283b4e78a484b4469a77f3df7d7067ac90",
+    "raw_model.ldr": "ef93f339a4672af6916b3468c26fb8768e97aea55f72f08017e21ce8331c47f7"
+  },
+  "ST2B-jar-03-C5-S42": {
+    "generation.json": "d91d6a900a205f8de02af27bca2c34da24c59307b8aae93be9d8b709a0e87eb4",
+    "raw.txt": "0c147fb5ac95027bb03ba24cc3fff0d0e7a3f8e9c9bdf468a23ed4ff3cdca39c",
+    "raw_model.ldr": "4e6ff0bf33cfd91e591d2b783657e120f68cb5bee7b9511b5f65fa383fde3b1a"
+  },
+  "ST2B-jar-04-C4-S42": {
+    "generation.json": "fba2d0e56f4eedeb0d8c296cda60ffc1a143220228918793fd34eb893231a482",
+    "raw.txt": "13b8e8676449c6ed7772dd2f299cf4a9bdd8ed7349fac748dbfbbdfbefd6b455",
+    "raw_model.ldr": "09cc46cb5e20e0f3cdee8cbe7dbbb55c7d3c55959f9d08d249c78e7cc47b0db9"
+  },
+  "ST2B-jar-05-C3-S42": {
+    "generation.json": "67ddee1aec0a217df482216c34316eea31e76fe35380f15241ab5f75d522fce8",
+    "raw.txt": "da091e674d166a01bc1ca43f7c8064cc966bbdcafd3aa44afec1f316032e4d79",
+    "raw_model.ldr": "b9984e14af4ecf82425351f9d5969dc336386df02dfb1edce5a05475dc79f69d"
+  },
+  "ST2B-mug-01-C2-S42": {
+    "generation.json": "bcc3a57d7c2a8415990cc5041ab407a09cb3ea133c7d3857f91df2b000fcfab6",
+    "raw.txt": "afaf3f94ac1106df6bfa6c417a4412611a29d9cb6219038aa79078341b98eee7",
+    "raw_model.ldr": "1bf0452cf9c40c9f491887b5a760a917d747ec0c70a4205199371f048ed01c52"
+  },
+  "ST2B-mug-02-C2-S42": {
+    "generation.json": "5b83eb8a2480f5d908571d8b1abad0bfc20d80927dfe4a7ba002d53b87d25242",
+    "raw.txt": "805c144e32627b9770b13d4a074bbeada9f5aa279b0c09ae55999baa56f5ddfd",
+    "raw_model.ldr": "e6bc2d0b31eb28bf1fe7d1084240ee39efc1d156d34cff5a711a19f321077aba"
+  },
+  "ST2B-mug-03-C5-S42": {
+    "generation.json": "47d797fd789a81c567c7c40703fb55de87bf2900f8cfce18ff3344345bec8bc6",
+    "raw.txt": "6f0a7206072b4992724f738b544152cd836fb130d01637d6f531bf3d60a5f591",
+    "raw_model.ldr": "b21e6511814c3ca552abb2f1244661dece24b57cd1fa0fa7b57c60dc4f714f08"
+  },
+  "ST2B-mug-04-C5-S42": {
+    "generation.json": "bf4bd1ec3c1ab17fd113eb65201b7489ef8d15fca2058a401693cfce340bf4fb",
+    "raw.txt": "748dbbd7dc71c54bf21591f125a7fdf58192f43aa72d8a862a0af3a99997f9fa",
+    "raw_model.ldr": "d7837021733ca35b27b4ec1ff42b5058653a2932982215793d9371821a2d9e26"
+  },
+  "ST2B-mug-05-C2-S42": {
+    "generation.json": "1382bb0f9e54b3bbcd1f8c5c611f148b6aeb8419ecc3729a401bc924db62fc41",
+    "raw.txt": "03a820f07b5f9fded4ac0169d44f6a4e2dd355d0d4a54f3e7b8fe7b032c43917",
+    "raw_model.ldr": "c136cc0bd85471e99e6c21ad536f43bcd433e01a73974b7d67df7b49878b1e82"
+  },
+  "ST2B-piano-01-C2-S42": {
+    "generation.json": "57455de77a449ef29ddcceef22c763fee89e36069cc44a90a79ef691bfb67135",
+    "raw.txt": "440d083c9ec1f641d930bc578fb37666662b75197e2001950a904019759af3b6",
+    "raw_model.ldr": "aa8bb1155965d115a644ecb996b5a9c5bb3cacc4ece4a2451353daecd182da45"
+  },
+  "ST2B-piano-02-C2-S42": {
+    "generation.json": "7cb0a34020c8b112f43eb9d3a33a8be91fe7044eac140341f7076f45f3c59238",
+    "raw.txt": "c5c45bc0a155802b9ab6dd593b3121a10dcfce78e43ed57093cb37806176c50c",
+    "raw_model.ldr": "c9854ecd65dece3a15ab9d5eec8e8b887222f0bc0f7468be358a2633e777421f"
+  },
+  "ST2B-piano-03-C2-S42": {
+    "generation.json": "c390eeacec1be2ed2fc8c5fde246a9117083109a3e4e5a335cdc332c17aa4ba4",
+    "raw.txt": "de972d8a9be17e463c2791331d6183c74c700239d73bad81a30dafe9d4ba8b41",
+    "raw_model.ldr": "c0758e11877f5597dee631ba4dd41c445c7b006c79b9adbef4f1ac0db0bad19c"
+  },
+  "ST2B-piano-04-C3-S42": {
+    "generation.json": "ad9176bd3ecd7191a3e2f40c2641082c41ec416a58d56e8b232e1c0574ea6b21",
+    "raw.txt": "fe167163e64547f12f2ae89b497fdf17fda1ad93e3bb7ad27af78aaa5807ad5e",
+    "raw_model.ldr": "cb0326af2162768cb98cc706401e06196d57ab49d027b26d62ab7b9c85333fa1"
+  },
+  "ST2B-piano-05-C4-S42": {
+    "generation.json": "b91f9e63abe8fd83597f3bfad9f80bf0781f5f8fd846431eac790b07d1b2a30d",
+    "raw.txt": "c5af57c752aecd498047273d3765cf5df2228ea42ea84dbc3f7d830d6545404a",
+    "raw_model.ldr": "f919cda209fe12c68140e75493a4f328770c65272c969295a11dc3664063ee31"
+  },
+  "ST2B-pot-01-C4-S42": {
+    "generation.json": "cb8e59819a903242f1122c1eadd462bede025ac1c4387f9fd0e996657493ebac",
+    "raw.txt": "1af908922bb7302b884f9c73b4a862fd4b9c28083b494ce425d063d7f5ff3f34",
+    "raw_model.ldr": "8430fa02750223dc98016159b0986412a88f384f20fd857ff706dac3c56b76f1"
+  },
+  "ST2B-pot-02-C3-S42": {
+    "generation.json": "3dde4cb699aef9b91e2558c0dc8f636929e300124e3e033635270938bd418234",
+    "raw.txt": "8b41a47aeec798686e9a7dd3f6d2c4b696c21e41fe56e44eced44e4714a35c66",
+    "raw_model.ldr": "eeca37375c5332688e4bbd5b61773978070e9951f20d5e827cd7bbdcbca38fac"
+  },
+  "ST2B-pot-03-C2-S42": {
+    "generation.json": "ef1d88fb8c767c0a25a49d9833e0e409e14d39aeb69544aa566b60c16a6e0ab8",
+    "raw.txt": "1589a79ae29c690a780e75f4385406940e4b971eb5744e3adac88b291c81fb79",
+    "raw_model.ldr": "6285273211444ce7f2775c47ce0d708af6d2e5ff6dc9a4cc87194d79b85d7cba"
+  },
+  "ST2B-pot-04-C1-S42": {
+    "generation.json": "320d059a110d165184fcfc0280a69ff7b92b449b98f9d27c8b0757aeae702da0",
+    "raw.txt": "3cde2774a74f25949f5ac2502a6c0ed2c31bea6c986d2c1fa8be9d031389724f",
+    "raw_model.ldr": "35501ef73eed30b65b9206bea129f28dcfed88f00d782bf894aa48f697367057"
+  },
+  "ST2B-pot-05-C3-S42": {
+    "generation.json": "ca9d50e76c7e6c39fb4cff00216d0c7ae5f98c6dbe25f82c91651db5dd743055",
+    "raw.txt": "0567e75bd214cc550597a9bb969c99ac7436bc506f6e06befca5148ae667918b",
+    "raw_model.ldr": "b9fcecf6a4c7eb613dadb099d1afd5bb4b78afdd6ffe11a5b48ca1c7b7aba6bf"
+  },
+  "ST2B-sofa-01-C3-S42": {
+    "generation.json": "6e1bd0e8eb1718cf8203780533482df1b41336169ced50d6ef1055ca690d5672",
+    "raw.txt": "53aaf89950ceb76c632a3d9a1c7c9770fb03605694e4eaf41c36945548cb8a1c",
+    "raw_model.ldr": "0f03956c27c23c9f423a2b967977dc6ba0697a752b09a77a1d820f8de4a1e270"
+  },
+  "ST2B-sofa-02-C2-S42": {
+    "generation.json": "c58d7f5a3be97dbe21a88f714f2bb8253f80ff09b4d39259f221785bee059625",
+    "raw.txt": "514bbd61e6d3fd6d8099e7a456e3b43bfe57d3976968087efedc911590077489",
+    "raw_model.ldr": "0b06e0f51f786ed346aeb55091ac55f159d3e41e775c6828bfdf2d1529b06197"
+  },
+  "ST2B-sofa-03-C4-S42": {
+    "generation.json": "6c49ad5e426971e8b63f18548925f6cf0fdb57dfe6b36582bd91215d510dfb64",
+    "raw.txt": "d1a9be22b8c9e2e836c38b9bf776a68e52093d0d32e62c867f4bd53b395c7ba8",
+    "raw_model.ldr": "5a6efcc321ba447750702849349e141f3867ce83898a5ae921c3148d51682dd2"
+  },
+  "ST2B-sofa-04-C2-S42": {
+    "generation.json": "bc7566d4d5584e682c3610ffc2049c016c132a7aacd4c4b14b063ab2f200dc7f",
+    "raw.txt": "925069a4d27c0c70db46b21e64855e1b877b42a2493fa2cfd410f0c549f1768f",
+    "raw_model.ldr": "f1cbe5fd8ed4ee82a0f7acf6238ca00ad69431937a3d30ca4e76583da20e7517"
+  },
+  "ST2B-sofa-05-C2-S42": {
+    "generation.json": "4557005bd09d8f4eb7365822b0c0aa1b6a5743e7ff763bf5e310f5eba7d094d9",
+    "raw.txt": "25aa88cfa23afd65121ca65fd6ac3577bbdcdcfae62d61c3fc4e83b4124a413d",
+    "raw_model.ldr": "355f2cb791f6cc26632034ef8d67b24eb71d3bdcb4933dfc103f52e67d5f2e15"
+  },
+  "ST2B-table-01-C1-S42": {
+    "generation.json": "2aeb6eadf3d32942ef0f0b6e53f1ca2687c186685c35eb69c7f8ada321f164a1",
+    "raw.txt": "d0351048dc3f37ff7ae49b5e05be1d3dabaf993c6db2410c119c700d215c347f",
+    "raw_model.ldr": "94bc93941e8891d0cf70a7de70c4185e6d4526cd2b2907a25ba312e87c06c689"
+  },
+  "ST2B-table-02-C2-S42": {
+    "generation.json": "b3b72d62761e0b6e2c91f4cabbc2e21dd745e3268f62da74c83aa9ca40444a83",
+    "raw.txt": "19639d4d103fed4e383d87668fc3a45ada05b59d594669ebab0b30317f79c511",
+    "raw_model.ldr": "975da354c9544f7c28546bfa986144b6755664933cdd57389251dcdefb2c77cd"
+  },
+  "ST2B-table-03-C5-S42": {
+    "generation.json": "cc3fddebec1e955a55ed219321864d605092bbefc6cd2ed99ba8d13fcce25da9",
+    "raw.txt": "19fc36d69d18b7bbf2cdc8b9d1de90f3849f1cd6fe7a2c0cd05d7888dfb0b90f",
+    "raw_model.ldr": "64a3458e29852a5787e3d9861bed4c3143c8b3884cccc30b8344db118f13c46b"
+  },
+  "ST2B-table-04-C3-S42": {
+    "generation.json": "3feb409e943488d22a1d8f15686030bce05d5ac125e19c006f9642921920cd90",
+    "raw.txt": "2f79993c832b6a65bfb06b44a52a7baccd7ceed462bacf6f6e12e817f6efddff",
+    "raw_model.ldr": "cfc4fefb08e4f2dc717607c2cce3169c80e53c3a7521a988231879a38bcbc37f"
+  },
+  "ST2B-table-05-C2-S42": {
+    "generation.json": "336152298b94fab5586bc42559695b93e8adaf2f047b9f9eabb2ba7cb23b293e",
+    "raw.txt": "47f03b9aa90ef91351f9eb9dda0283401feff033b45cf13a4b51954b981eb8b6",
+    "raw_model.ldr": "947d5871837cd124bb62047810333e40a1328e8ef0a0f2a40d97c074a8b2f608"
+  },
+  "ST2B-tower-01-C3-S42": {
+    "generation.json": "bd873d90287c437b66b36bc31aa644399d17569f297e0f2afede73c301dd5bb7",
+    "raw.txt": "db1c50cf59d14e70cdeb309ccd6c6093da4bdd936130b092af7edd64b974cf63",
+    "raw_model.ldr": "e14ab645c1b16a793045a6357d29ff099737d62bdae2e041c0de6b086318bc0b"
+  },
+  "ST2B-tower-02-C3-S42": {
+    "generation.json": "d5fd81aafda98a1de4d7989ffc45654545cec6196f67be1527c9ae4be8c708fe",
+    "raw.txt": "65275e9dd3eaa0d8b850f4b4ea746308b56c9769c17c512f890b6187d445df63",
+    "raw_model.ldr": "07021cae46e0273b426dd42ba5b946a0b4b3c96a3c319c5f4fd8bc12773a59bb"
+  },
+  "ST2B-tower-03-C2-S42": {
+    "generation.json": "48938125f4ce732d49fe09672dde495bd0cb098bdc826df5f56923eae7426a2e",
+    "raw.txt": "cec87dba828ba003e53619e93a05e32a6e39ceed1fd6d324446a745bdaf0c86d",
+    "raw_model.ldr": "7bd6032199679db14de1a12129e2ed4f15c80a0f253ed8fcdd786ba3c7ecaa9f"
+  },
+  "ST2B-tower-04-C4-S42": {
+    "generation.json": "0e02948c129685a8d7a62ede63c8cbbbd637b0566366979bf0c2646561f7ffee",
+    "raw.txt": "e683b5af08356a1d28561471b77234503df246f1c69518c35bd6ada1e48da890",
+    "raw_model.ldr": "2f22af69f48eb8c38655b11cd882a5a557e1166bc8edcaa3a2401f9885336ec3"
+  },
+  "ST2B-tower-05-C5-S42": {
+    "generation.json": "ba0095b62c9498144ebdd91ffe73936014cbcc0327b2596a7b25678d7eea4632",
+    "raw.txt": "5d75c29f15dd69295bb47ccdb82fd02e1c0240d939a4ceed9461ab5d55129ba1",
+    "raw_model.ldr": "6d2951517c6269104b1bdf126383039fc04df109220c46f52d577d12b909b5c0"
+  },
+  "ST2B-train-01-C3-S42": {
+    "generation.json": "24f0de87e105015438246222e2ae12783243ce3ce1e35a1b3a9955a99a53c86b",
+    "raw.txt": "f3c29277505eaece4978cba7fca118985591f7b88e91195e7be959df137fe75e",
+    "raw_model.ldr": "5f276b49247203c235d98fe608df09071dcb62211a2c463311a31b9e9aacafee"
+  },
+  "ST2B-train-02-C4-S42": {
+    "generation.json": "6316415f05abc1f5ec1828f20420856fe73c279902403636b437eae3108f4220",
+    "raw.txt": "30084f58cf4088128548ff80425ec7cf57c73e149d68dc4718fd502308ca9ede",
+    "raw_model.ldr": "6617a50e4fd8130ec796ef5fe0909b8ded736cce41aef8ddbe499e2e8054e823"
+  },
+  "ST2B-train-03-C1-S42": {
+    "generation.json": "d663088293a957559b0de02a6f1b1fec0e33d04ee02284457128100e297421e0",
+    "raw.txt": "1018b83a969125041b4f10d86c5d255d5be33ebc9975ef1c526d7285dde0e6f7",
+    "raw_model.ldr": "d85a4d93b134b6204fb23505eee9509695c4b8e7fa2401f398c4e39a631a8154"
+  },
+  "ST2B-train-04-C1-S42": {
+    "generation.json": "a1b3a389e2eec708b37ff607c85c9e9886bcead108b3d064d8b39d0ca20c4649",
+    "raw.txt": "8dd78bbfedf2fd68cb463e60e75cc238480ef9f37d35aa6989275c15cf937181",
+    "raw_model.ldr": "68052540dba3bd0464416d33dc2b09168d162e920ce1fa858b28257aaeb43d3c"
+  },
+  "ST2B-train-05-C4-S42": {
+    "generation.json": "68bc1dc564b42e85be11e30116ad420cbeb123dcea82b18001579ed75b089459",
+    "raw.txt": "fecd545a49e6ac64cb8f8e826c7947d5950f978dbbc579c38cc5bb040e47e46a",
+    "raw_model.ldr": "485c503579374d086410c37ef17ff18a35bc5416f4d8bad3a51d5dd983551a92"
+  },
+  "ST2B-vessel-01-C1-S42": {
+    "generation.json": "30eca54eb06115732423f68795130a6cb7295f95776ba5bbe0faaf1f8e37ee56",
+    "raw.txt": "3e8579a4a58d5369ce4ba7ee9d7bc8dc9db703c151989e17e3c1bb865b765ef2",
+    "raw_model.ldr": "58d985aa30876d2c42dd97396b3cf02159187ddba7cac6a32d09af8a6608ab70"
+  },
+  "ST2B-vessel-02-C5-S42": {
+    "generation.json": "f75711c6b89f2a974270bf0c2037d1ec8d15ebd6aacdd07d46dfa8fd35395ea8",
+    "raw.txt": "628629166cbe0d0a792f67bd6b1d721497fc349e18b35975dfc3cc28f9933fe3",
+    "raw_model.ldr": "aa8f7e59a0cc922437969b5adf4aea7814ce7171cdb828713bf030469267b395"
+  },
+  "ST2B-vessel-04-C4-S42": {
+    "generation.json": "1358ba272077385d1e046b78e2520566b14db04408b9d7b3d8629fb199aca3d9",
+    "raw.txt": "94a69457b6c745c010da79babcdab03b43cb827bf7f599925d04d54cefad096b",
+    "raw_model.ldr": "c586042dddf513b5fdd907f864c5fcd2eb51a42321d50d2fce2803b6c2e931c9"
+  },
+  "ST2B-vessel-05-C3-S42": {
+    "generation.json": "e140c5d40ef41a8a8822e911a996a1b1fc8e50e5dd8a70b0c5ede10013863a59",
+    "raw.txt": "568b2e48d12e61764cdf1e76cdfec6e29346e60c58fd097f4a878e00465943dc",
+    "raw_model.ldr": "277ad46f2bb46379dc98ef2d52dd69ca10f21787090b8ad9795cb65c8b40c18e"
+  }
+}

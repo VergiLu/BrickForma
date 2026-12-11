@@ -1,0 +1,102 @@
+{
+  "ok": false,
+  "cpu_only": false,
+  "roles": {
+    "gpu": null,
+    "structure": "D:\\PythonEnvs\\brickmore-paper\\Scripts\\python.exe",
+    "render": "D:\\PythonEnvs\\brickmore-paper\\Scripts\\python.exe"
+  },
+  "models": {},
+  "missing": [
+    "GPU runtime: CUDA + torch/torchvision/transformers/open_clip/qwen-vl-utils/accelerate"
+  ],
+  "probes": [
+    {
+      "python": "D:\\PythonEnvs\\brickmore-eval\\Scripts\\python.exe",
+      "version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "modules": {
+        "numpy": true,
+        "scipy": true,
+        "numba": false,
+        "PIL": true,
+        "bricknet": false,
+        "meshlib": false,
+        "torch": true,
+        "torchvision": true,
+        "transformers": true,
+        "open_clip": true,
+        "qwen_vl_utils": false,
+        "huggingface_hub": true,
+        "accelerate": true
+      },
+      "models": {
+        "vqa": {
+          "ok": false,
+          "error": "Cannot find an appropriate cached snapshot folder for the specified revision on the local disk and outgoing traffic has been disabled. To enable repo look-ups and downloads online, pass 'local_files_only=False' as input."
+        },
+        "pe": {
+          "ok": false,
+          "error": "Cannot find an appropriate cached snapshot folder for the specified revision on the local disk and outgoing traffic has been disabled. To enable repo look-ups and downloads online, pass 'local_files_only=False' as input."
+        },
+        "siglip2": {
+          "ok": false,
+          "error": "Cannot find an appropriate cached snapshot folder for the specified revision on the local disk and outgoing traffic has been disabled. To enable repo look-ups and downloads online, pass 'local_files_only=False' as input."
+        }
+      },
+      "bricknet_version": null,
+      "versions": {
+        "numpy": "2.5.4",
+        "torch": "2.8.0+cu128",
+        "transformers": "4.57.1",
+        "open_clip_torch": "3.2.0",
+        "pillow": "13.0.0"
+      },
+      "render_ready": false,
+      "structure_ready": false,
+      "render_error": "ModuleNotFoundError(\"No module named 'numba'\")",
+      "structure_error": "ModuleNotFoundError(\"No module named 'bricknet'\")",
+      "cuda": true,
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "free_gib": 4.9609375,
+        "total_gib": 5.99658203125
+      }
+    },
+    {
+      "python": "D:\\PythonEnvs\\brickmore-paper\\Scripts\\python.exe",
+      "version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+      "modules": {
+        "numpy": true,
+        "scipy": true,
+        "numba": true,
+        "PIL": true,
+        "bricknet": true,
+        "meshlib": true,
+        "torch": false,
+        "torchvision": false,
+        "transformers": false,
+        "open_clip": false,
+        "qwen_vl_utils": false,
+        "huggingface_hub": false,
+        "accelerate": false
+      },
+      "models": {},
+      "bricknet_version": "0.1.0",
+      "versions": {
+        "numpy": "2.2.6",
+        "numba": "0.61.2",
+        "meshlib": "3.1.4.297",
+        "pillow": "11.3.0"
+      },
+      "render_ready": true,
+      "structure_ready": true
+    }
+  ],
+  "assets_ok": true,
+  "download_instructions": [
+    "On a connected Windows/Linux transfer host: python Scripts/fetch.py wheels",
+    "If model cache is missing: python Scripts/fetch.py models --metrics vqa pe siglip2",
+    "GPU dependency wheels: use matching Linux/WSL Python with python Scripts/fetch.py pip-plan",
+    "Transfer Downloads/ to the same extracted package on the internal server, then bash setup.sh --offline"
+  ]
+}

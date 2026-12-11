@@ -1,0 +1,526 @@
+﻿job_id,prompt_id,category,level,seed,old_job_match,brickforma_first,brickforma_first_backend,brickforma_retry,brickforma_strict_action,brickgpt,bricknet
+ST2B-basket-01-C1-S42,ST2B-basket-01-C1,basket,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-01-C2-S42,ST2B-basket-01-C2,basket,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-01-C3-S42,ST2B-basket-01-C3,basket,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-01-C4-S42,ST2B-basket-01-C4,basket,L4,42,True,complete,transformers/legacy,not_found,different_backend,not_found,not_found
+ST2B-basket-01-C5-S42,ST2B-basket-01-C5,basket,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-02-C1-S42,ST2B-basket-02-C1,basket,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-02-C2-S42,ST2B-basket-02-C2,basket,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-02-C3-S42,ST2B-basket-02-C3,basket,L3,42,True,truncated,llama.cpp b12359 CUDA,truncated,incomplete_after_retry,not_found,not_found
+ST2B-basket-02-C4-S42,ST2B-basket-02-C4,basket,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-02-C5-S42,ST2B-basket-02-C5,basket,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-03-C1-S42,ST2B-basket-03-C1,basket,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-03-C2-S42,ST2B-basket-03-C2,basket,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-03-C3-S42,ST2B-basket-03-C3,basket,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-03-C4-S42,ST2B-basket-03-C4,basket,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-03-C5-S42,ST2B-basket-03-C5,basket,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-basket-04-C1-S42,ST2B-basket-04-C1,basket,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-04-C2-S42,ST2B-basket-04-C2,basket,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-04-C3-S42,ST2B-basket-04-C3,basket,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-04-C4-S42,ST2B-basket-04-C4,basket,L4,42,True,truncated,llama.cpp b12359 CUDA,complete,recovery_only_16384,not_found,not_found
+ST2B-basket-04-C5-S42,ST2B-basket-04-C5,basket,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-05-C1-S42,ST2B-basket-05-C1,basket,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-05-C2-S42,ST2B-basket-05-C2,basket,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-05-C3-S42,ST2B-basket-05-C3,basket,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-05-C4-S42,ST2B-basket-05-C4,basket,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-basket-05-C5-S42,ST2B-basket-05-C5,basket,L5,42,True,truncated,llama.cpp b12359 CUDA,complete,recovery_only_16384,not_found,not_found
+ST2B-bed-01-C1-S42,ST2B-bed-01-C1,bed,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-01-C2-S42,ST2B-bed-01-C2,bed,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bed-01-C3-S42,ST2B-bed-01-C3,bed,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-01-C4-S42,ST2B-bed-01-C4,bed,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-01-C5-S42,ST2B-bed-01-C5,bed,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-02-C1-S42,ST2B-bed-02-C1,bed,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bed-02-C2-S42,ST2B-bed-02-C2,bed,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-02-C3-S42,ST2B-bed-02-C3,bed,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-02-C4-S42,ST2B-bed-02-C4,bed,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-02-C5-S42,ST2B-bed-02-C5,bed,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-03-C1-S42,ST2B-bed-03-C1,bed,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-03-C2-S42,ST2B-bed-03-C2,bed,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bed-03-C3-S42,ST2B-bed-03-C3,bed,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-03-C4-S42,ST2B-bed-03-C4,bed,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-03-C5-S42,ST2B-bed-03-C5,bed,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-04-C1-S42,ST2B-bed-04-C1,bed,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bed-04-C2-S42,ST2B-bed-04-C2,bed,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-04-C3-S42,ST2B-bed-04-C3,bed,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-04-C4-S42,ST2B-bed-04-C4,bed,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-04-C5-S42,ST2B-bed-04-C5,bed,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-05-C1-S42,ST2B-bed-05-C1,bed,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-05-C2-S42,ST2B-bed-05-C2,bed,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-05-C3-S42,ST2B-bed-05-C3,bed,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bed-05-C4-S42,ST2B-bed-05-C4,bed,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bed-05-C5-S42,ST2B-bed-05-C5,bed,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-01-C1-S42,ST2B-bench-01-C1,bench,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bench-01-C2-S42,ST2B-bench-01-C2,bench,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-01-C3-S42,ST2B-bench-01-C3,bench,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-01-C4-S42,ST2B-bench-01-C4,bench,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-01-C5-S42,ST2B-bench-01-C5,bench,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-02-C1-S42,ST2B-bench-02-C1,bench,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-02-C2-S42,ST2B-bench-02-C2,bench,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-02-C3-S42,ST2B-bench-02-C3,bench,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-02-C4-S42,ST2B-bench-02-C4,bench,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-02-C5-S42,ST2B-bench-02-C5,bench,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bench-03-C1-S42,ST2B-bench-03-C1,bench,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-03-C2-S42,ST2B-bench-03-C2,bench,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bench-03-C3-S42,ST2B-bench-03-C3,bench,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-03-C4-S42,ST2B-bench-03-C4,bench,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-03-C5-S42,ST2B-bench-03-C5,bench,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-04-C1-S42,ST2B-bench-04-C1,bench,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-04-C2-S42,ST2B-bench-04-C2,bench,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-04-C3-S42,ST2B-bench-04-C3,bench,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bench-04-C4-S42,ST2B-bench-04-C4,bench,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-04-C5-S42,ST2B-bench-04-C5,bench,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-05-C1-S42,ST2B-bench-05-C1,bench,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bench-05-C2-S42,ST2B-bench-05-C2,bench,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-05-C3-S42,ST2B-bench-05-C3,bench,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-05-C4-S42,ST2B-bench-05-C4,bench,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bench-05-C5-S42,ST2B-bench-05-C5,bench,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-01-C1-S42,ST2B-birdhouse-01-C1,birdhouse,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-birdhouse-01-C2-S42,ST2B-birdhouse-01-C2,birdhouse,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-01-C3-S42,ST2B-birdhouse-01-C3,birdhouse,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-01-C4-S42,ST2B-birdhouse-01-C4,birdhouse,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-01-C5-S42,ST2B-birdhouse-01-C5,birdhouse,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-02-C1-S42,ST2B-birdhouse-02-C1,birdhouse,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-02-C2-S42,ST2B-birdhouse-02-C2,birdhouse,L2,42,True,truncated,llama.cpp b12359 CUDA,truncated,incomplete_after_retry,not_found,not_found
+ST2B-birdhouse-02-C3-S42,ST2B-birdhouse-02-C3,birdhouse,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-02-C4-S42,ST2B-birdhouse-02-C4,birdhouse,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-02-C5-S42,ST2B-birdhouse-02-C5,birdhouse,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-03-C1-S42,ST2B-birdhouse-03-C1,birdhouse,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-03-C2-S42,ST2B-birdhouse-03-C2,birdhouse,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-03-C3-S42,ST2B-birdhouse-03-C3,birdhouse,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-03-C4-S42,ST2B-birdhouse-03-C4,birdhouse,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-birdhouse-03-C5-S42,ST2B-birdhouse-03-C5,birdhouse,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-04-C1-S42,ST2B-birdhouse-04-C1,birdhouse,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-04-C2-S42,ST2B-birdhouse-04-C2,birdhouse,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-birdhouse-04-C3-S42,ST2B-birdhouse-04-C3,birdhouse,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-04-C4-S42,ST2B-birdhouse-04-C4,birdhouse,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-04-C5-S42,ST2B-birdhouse-04-C5,birdhouse,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-05-C1-S42,ST2B-birdhouse-05-C1,birdhouse,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-05-C2-S42,ST2B-birdhouse-05-C2,birdhouse,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-05-C3-S42,ST2B-birdhouse-05-C3,birdhouse,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-birdhouse-05-C4-S42,ST2B-birdhouse-05-C4,birdhouse,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-birdhouse-05-C5-S42,ST2B-birdhouse-05-C5,birdhouse,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-01-C1-S42,ST2B-bookshelf-01-C1,bookshelf,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-01-C2-S42,ST2B-bookshelf-01-C2,bookshelf,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-01-C3-S42,ST2B-bookshelf-01-C3,bookshelf,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-01-C4-S42,ST2B-bookshelf-01-C4,bookshelf,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bookshelf-01-C5-S42,ST2B-bookshelf-01-C5,bookshelf,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-02-C1-S42,ST2B-bookshelf-02-C1,bookshelf,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-02-C2-S42,ST2B-bookshelf-02-C2,bookshelf,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-02-C3-S42,ST2B-bookshelf-02-C3,bookshelf,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-02-C4-S42,ST2B-bookshelf-02-C4,bookshelf,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bookshelf-02-C5-S42,ST2B-bookshelf-02-C5,bookshelf,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-03-C1-S42,ST2B-bookshelf-03-C1,bookshelf,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bookshelf-03-C2-S42,ST2B-bookshelf-03-C2,bookshelf,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-03-C3-S42,ST2B-bookshelf-03-C3,bookshelf,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-03-C4-S42,ST2B-bookshelf-03-C4,bookshelf,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-03-C5-S42,ST2B-bookshelf-03-C5,bookshelf,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-04-C1-S42,ST2B-bookshelf-04-C1,bookshelf,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-04-C2-S42,ST2B-bookshelf-04-C2,bookshelf,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-04-C3-S42,ST2B-bookshelf-04-C3,bookshelf,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-04-C4-S42,ST2B-bookshelf-04-C4,bookshelf,L4,42,True,truncated,llama.cpp b12359 CUDA,complete,recovery_only_16384,not_found,not_found
+ST2B-bookshelf-04-C5-S42,ST2B-bookshelf-04-C5,bookshelf,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-05-C1-S42,ST2B-bookshelf-05-C1,bookshelf,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bookshelf-05-C2-S42,ST2B-bookshelf-05-C2,bookshelf,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-05-C3-S42,ST2B-bookshelf-05-C3,bookshelf,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-05-C4-S42,ST2B-bookshelf-05-C4,bookshelf,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bookshelf-05-C5-S42,ST2B-bookshelf-05-C5,bookshelf,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-01-C1-S42,ST2B-bottle-01-C1,bottle,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-01-C2-S42,ST2B-bottle-01-C2,bottle,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-01-C3-S42,ST2B-bottle-01-C3,bottle,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-01-C4-S42,ST2B-bottle-01-C4,bottle,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bottle-01-C5-S42,ST2B-bottle-01-C5,bottle,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-02-C1-S42,ST2B-bottle-02-C1,bottle,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-02-C2-S42,ST2B-bottle-02-C2,bottle,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bottle-02-C3-S42,ST2B-bottle-02-C3,bottle,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-02-C4-S42,ST2B-bottle-02-C4,bottle,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-02-C5-S42,ST2B-bottle-02-C5,bottle,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-03-C1-S42,ST2B-bottle-03-C1,bottle,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-03-C2-S42,ST2B-bottle-03-C2,bottle,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-03-C3-S42,ST2B-bottle-03-C3,bottle,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-03-C4-S42,ST2B-bottle-03-C4,bottle,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-03-C5-S42,ST2B-bottle-03-C5,bottle,L5,42,True,truncated,llama.cpp b12359 CUDA,complete,recovery_only_16384,not_found,not_found
+ST2B-bottle-04-C1-S42,ST2B-bottle-04-C1,bottle,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bottle-04-C2-S42,ST2B-bottle-04-C2,bottle,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-04-C3-S42,ST2B-bottle-04-C3,bottle,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-04-C4-S42,ST2B-bottle-04-C4,bottle,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-04-C5-S42,ST2B-bottle-04-C5,bottle,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-05-C1-S42,ST2B-bottle-05-C1,bottle,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-05-C2-S42,ST2B-bottle-05-C2,bottle,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bottle-05-C3-S42,ST2B-bottle-05-C3,bottle,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-05-C4-S42,ST2B-bottle-05-C4,bottle,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bottle-05-C5-S42,ST2B-bottle-05-C5,bottle,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-01-C1-S42,ST2B-bowl-01-C1,bowl,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-01-C2-S42,ST2B-bowl-01-C2,bowl,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-01-C3-S42,ST2B-bowl-01-C3,bowl,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-01-C4-S42,ST2B-bowl-01-C4,bowl,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-01-C5-S42,ST2B-bowl-01-C5,bowl,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bowl-02-C1-S42,ST2B-bowl-02-C1,bowl,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-02-C2-S42,ST2B-bowl-02-C2,bowl,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-02-C3-S42,ST2B-bowl-02-C3,bowl,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-02-C4-S42,ST2B-bowl-02-C4,bowl,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-02-C5-S42,ST2B-bowl-02-C5,bowl,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bowl-03-C1-S42,ST2B-bowl-03-C1,bowl,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-03-C2-S42,ST2B-bowl-03-C2,bowl,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-03-C3-S42,ST2B-bowl-03-C3,bowl,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-03-C4-S42,ST2B-bowl-03-C4,bowl,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-03-C5-S42,ST2B-bowl-03-C5,bowl,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bowl-04-C1-S42,ST2B-bowl-04-C1,bowl,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bowl-04-C2-S42,ST2B-bowl-04-C2,bowl,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-04-C3-S42,ST2B-bowl-04-C3,bowl,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-04-C4-S42,ST2B-bowl-04-C4,bowl,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-04-C5-S42,ST2B-bowl-04-C5,bowl,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-05-C1-S42,ST2B-bowl-05-C1,bowl,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-05-C2-S42,ST2B-bowl-05-C2,bowl,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-05-C3-S42,ST2B-bowl-05-C3,bowl,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bowl-05-C4-S42,ST2B-bowl-05-C4,bowl,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bowl-05-C5-S42,ST2B-bowl-05-C5,bowl,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-01-C1-S42,ST2B-bus-01-C1,bus,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-01-C2-S42,ST2B-bus-01-C2,bus,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-01-C3-S42,ST2B-bus-01-C3,bus,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-01-C4-S42,ST2B-bus-01-C4,bus,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-01-C5-S42,ST2B-bus-01-C5,bus,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bus-02-C1-S42,ST2B-bus-02-C1,bus,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bus-02-C2-S42,ST2B-bus-02-C2,bus,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-02-C3-S42,ST2B-bus-02-C3,bus,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-02-C4-S42,ST2B-bus-02-C4,bus,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-02-C5-S42,ST2B-bus-02-C5,bus,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-03-C1-S42,ST2B-bus-03-C1,bus,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-03-C2-S42,ST2B-bus-03-C2,bus,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bus-03-C3-S42,ST2B-bus-03-C3,bus,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-03-C4-S42,ST2B-bus-03-C4,bus,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-03-C5-S42,ST2B-bus-03-C5,bus,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-04-C1-S42,ST2B-bus-04-C1,bus,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-04-C2-S42,ST2B-bus-04-C2,bus,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-04-C3-S42,ST2B-bus-04-C3,bus,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bus-04-C4-S42,ST2B-bus-04-C4,bus,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-04-C5-S42,ST2B-bus-04-C5,bus,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-05-C1-S42,ST2B-bus-05-C1,bus,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-05-C2-S42,ST2B-bus-05-C2,bus,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-05-C3-S42,ST2B-bus-05-C3,bus,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-bus-05-C4-S42,ST2B-bus-05-C4,bus,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-bus-05-C5-S42,ST2B-bus-05-C5,bus,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-01-C1-S42,ST2B-camera-01-C1,camera,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-01-C2-S42,ST2B-camera-01-C2,camera,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-01-C3-S42,ST2B-camera-01-C3,camera,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-01-C4-S42,ST2B-camera-01-C4,camera,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-01-C5-S42,ST2B-camera-01-C5,camera,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-camera-02-C1-S42,ST2B-camera-02-C1,camera,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-02-C2-S42,ST2B-camera-02-C2,camera,L2,42,True,truncated,llama.cpp b12359 CUDA,truncated,incomplete_after_retry,not_found,not_found
+ST2B-camera-02-C3-S42,ST2B-camera-02-C3,camera,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-02-C4-S42,ST2B-camera-02-C4,camera,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-02-C5-S42,ST2B-camera-02-C5,camera,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-03-C1-S42,ST2B-camera-03-C1,camera,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-03-C2-S42,ST2B-camera-03-C2,camera,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-03-C3-S42,ST2B-camera-03-C3,camera,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-03-C4-S42,ST2B-camera-03-C4,camera,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-camera-03-C5-S42,ST2B-camera-03-C5,camera,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-04-C1-S42,ST2B-camera-04-C1,camera,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-camera-04-C2-S42,ST2B-camera-04-C2,camera,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-04-C3-S42,ST2B-camera-04-C3,camera,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-04-C4-S42,ST2B-camera-04-C4,camera,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-04-C5-S42,ST2B-camera-04-C5,camera,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-05-C1-S42,ST2B-camera-05-C1,camera,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-05-C2-S42,ST2B-camera-05-C2,camera,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-05-C3-S42,ST2B-camera-05-C3,camera,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-camera-05-C4-S42,ST2B-camera-05-C4,camera,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-camera-05-C5-S42,ST2B-camera-05-C5,camera,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-01-C1-S42,ST2B-car-01-C1,car,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-car-01-C2-S42,ST2B-car-01-C2,car,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-01-C3-S42,ST2B-car-01-C3,car,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-01-C4-S42,ST2B-car-01-C4,car,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-01-C5-S42,ST2B-car-01-C5,car,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-02-C1-S42,ST2B-car-02-C1,car,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-02-C2-S42,ST2B-car-02-C2,car,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-02-C3-S42,ST2B-car-02-C3,car,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-car-02-C4-S42,ST2B-car-02-C4,car,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-02-C5-S42,ST2B-car-02-C5,car,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-03-C1-S42,ST2B-car-03-C1,car,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-car-03-C2-S42,ST2B-car-03-C2,car,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-03-C3-S42,ST2B-car-03-C3,car,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-03-C4-S42,ST2B-car-03-C4,car,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-03-C5-S42,ST2B-car-03-C5,car,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-04-C1-S42,ST2B-car-04-C1,car,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-04-C2-S42,ST2B-car-04-C2,car,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-04-C3-S42,ST2B-car-04-C3,car,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-car-04-C4-S42,ST2B-car-04-C4,car,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-04-C5-S42,ST2B-car-04-C5,car,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-05-C1-S42,ST2B-car-05-C1,car,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-05-C2-S42,ST2B-car-05-C2,car,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-05-C3-S42,ST2B-car-05-C3,car,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-05-C4-S42,ST2B-car-05-C4,car,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-car-05-C5-S42,ST2B-car-05-C5,car,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-chair-01-C1-S42,ST2B-chair-01-C1,chair,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-01-C2-S42,ST2B-chair-01-C2,chair,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-01-C3-S42,ST2B-chair-01-C3,chair,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-01-C4-S42,ST2B-chair-01-C4,chair,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-01-C5-S42,ST2B-chair-01-C5,chair,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-chair-02-C1-S42,ST2B-chair-02-C1,chair,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-02-C2-S42,ST2B-chair-02-C2,chair,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-chair-02-C3-S42,ST2B-chair-02-C3,chair,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-02-C4-S42,ST2B-chair-02-C4,chair,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-02-C5-S42,ST2B-chair-02-C5,chair,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-03-C1-S42,ST2B-chair-03-C1,chair,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-03-C2-S42,ST2B-chair-03-C2,chair,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-03-C3-S42,ST2B-chair-03-C3,chair,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-03-C4-S42,ST2B-chair-03-C4,chair,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-chair-03-C5-S42,ST2B-chair-03-C5,chair,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-04-C1-S42,ST2B-chair-04-C1,chair,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-04-C2-S42,ST2B-chair-04-C2,chair,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-04-C3-S42,ST2B-chair-04-C3,chair,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-04-C4-S42,ST2B-chair-04-C4,chair,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-04-C5-S42,ST2B-chair-04-C5,chair,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-chair-05-C1-S42,ST2B-chair-05-C1,chair,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-05-C2-S42,ST2B-chair-05-C2,chair,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-chair-05-C3-S42,ST2B-chair-05-C3,chair,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-05-C4-S42,ST2B-chair-05-C4,chair,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-chair-05-C5-S42,ST2B-chair-05-C5,chair,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-01-C1-S42,ST2B-guitar-01-C1,guitar,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-01-C2-S42,ST2B-guitar-01-C2,guitar,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-guitar-01-C3-S42,ST2B-guitar-01-C3,guitar,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-01-C4-S42,ST2B-guitar-01-C4,guitar,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-01-C5-S42,ST2B-guitar-01-C5,guitar,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-02-C1-S42,ST2B-guitar-02-C1,guitar,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-02-C2-S42,ST2B-guitar-02-C2,guitar,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-02-C3-S42,ST2B-guitar-02-C3,guitar,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-02-C4-S42,ST2B-guitar-02-C4,guitar,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-guitar-02-C5-S42,ST2B-guitar-02-C5,guitar,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-03-C1-S42,ST2B-guitar-03-C1,guitar,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-03-C2-S42,ST2B-guitar-03-C2,guitar,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-03-C3-S42,ST2B-guitar-03-C3,guitar,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-03-C4-S42,ST2B-guitar-03-C4,guitar,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-guitar-03-C5-S42,ST2B-guitar-03-C5,guitar,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-04-C1-S42,ST2B-guitar-04-C1,guitar,L1,42,True,truncated,llama.cpp b12359 CUDA,complete,recovery_only_16384,not_found,not_found
+ST2B-guitar-04-C2-S42,ST2B-guitar-04-C2,guitar,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-04-C3-S42,ST2B-guitar-04-C3,guitar,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-04-C4-S42,ST2B-guitar-04-C4,guitar,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-04-C5-S42,ST2B-guitar-04-C5,guitar,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-05-C1-S42,ST2B-guitar-05-C1,guitar,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-guitar-05-C2-S42,ST2B-guitar-05-C2,guitar,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-05-C3-S42,ST2B-guitar-05-C3,guitar,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-05-C4-S42,ST2B-guitar-05-C4,guitar,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-guitar-05-C5-S42,ST2B-guitar-05-C5,guitar,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-01-C1-S42,ST2B-jar-01-C1,jar,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-01-C2-S42,ST2B-jar-01-C2,jar,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-01-C3-S42,ST2B-jar-01-C3,jar,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-jar-01-C4-S42,ST2B-jar-01-C4,jar,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-01-C5-S42,ST2B-jar-01-C5,jar,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-02-C1-S42,ST2B-jar-02-C1,jar,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-02-C2-S42,ST2B-jar-02-C2,jar,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-02-C3-S42,ST2B-jar-02-C3,jar,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-jar-02-C4-S42,ST2B-jar-02-C4,jar,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-02-C5-S42,ST2B-jar-02-C5,jar,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-03-C1-S42,ST2B-jar-03-C1,jar,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-03-C2-S42,ST2B-jar-03-C2,jar,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-03-C3-S42,ST2B-jar-03-C3,jar,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-03-C4-S42,ST2B-jar-03-C4,jar,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-03-C5-S42,ST2B-jar-03-C5,jar,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-jar-04-C1-S42,ST2B-jar-04-C1,jar,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-04-C2-S42,ST2B-jar-04-C2,jar,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-04-C3-S42,ST2B-jar-04-C3,jar,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-04-C4-S42,ST2B-jar-04-C4,jar,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-jar-04-C5-S42,ST2B-jar-04-C5,jar,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-05-C1-S42,ST2B-jar-05-C1,jar,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-05-C2-S42,ST2B-jar-05-C2,jar,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-05-C3-S42,ST2B-jar-05-C3,jar,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-jar-05-C4-S42,ST2B-jar-05-C4,jar,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-jar-05-C5-S42,ST2B-jar-05-C5,jar,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-01-C1-S42,ST2B-mug-01-C1,mug,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-01-C2-S42,ST2B-mug-01-C2,mug,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-mug-01-C3-S42,ST2B-mug-01-C3,mug,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-01-C4-S42,ST2B-mug-01-C4,mug,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-01-C5-S42,ST2B-mug-01-C5,mug,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-02-C1-S42,ST2B-mug-02-C1,mug,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-02-C2-S42,ST2B-mug-02-C2,mug,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-mug-02-C3-S42,ST2B-mug-02-C3,mug,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-02-C4-S42,ST2B-mug-02-C4,mug,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-02-C5-S42,ST2B-mug-02-C5,mug,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-03-C1-S42,ST2B-mug-03-C1,mug,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-03-C2-S42,ST2B-mug-03-C2,mug,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-03-C3-S42,ST2B-mug-03-C3,mug,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-03-C4-S42,ST2B-mug-03-C4,mug,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-03-C5-S42,ST2B-mug-03-C5,mug,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-mug-04-C1-S42,ST2B-mug-04-C1,mug,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-04-C2-S42,ST2B-mug-04-C2,mug,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-04-C3-S42,ST2B-mug-04-C3,mug,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-04-C4-S42,ST2B-mug-04-C4,mug,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-04-C5-S42,ST2B-mug-04-C5,mug,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-mug-05-C1-S42,ST2B-mug-05-C1,mug,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-05-C2-S42,ST2B-mug-05-C2,mug,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-mug-05-C3-S42,ST2B-mug-05-C3,mug,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-05-C4-S42,ST2B-mug-05-C4,mug,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-mug-05-C5-S42,ST2B-mug-05-C5,mug,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-01-C1-S42,ST2B-piano-01-C1,piano,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-01-C2-S42,ST2B-piano-01-C2,piano,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-piano-01-C3-S42,ST2B-piano-01-C3,piano,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-01-C4-S42,ST2B-piano-01-C4,piano,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-01-C5-S42,ST2B-piano-01-C5,piano,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-02-C1-S42,ST2B-piano-02-C1,piano,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-02-C2-S42,ST2B-piano-02-C2,piano,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-piano-02-C3-S42,ST2B-piano-02-C3,piano,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-02-C4-S42,ST2B-piano-02-C4,piano,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-02-C5-S42,ST2B-piano-02-C5,piano,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-03-C1-S42,ST2B-piano-03-C1,piano,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-03-C2-S42,ST2B-piano-03-C2,piano,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-piano-03-C3-S42,ST2B-piano-03-C3,piano,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-03-C4-S42,ST2B-piano-03-C4,piano,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-03-C5-S42,ST2B-piano-03-C5,piano,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-04-C1-S42,ST2B-piano-04-C1,piano,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-04-C2-S42,ST2B-piano-04-C2,piano,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-04-C3-S42,ST2B-piano-04-C3,piano,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-piano-04-C4-S42,ST2B-piano-04-C4,piano,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-04-C5-S42,ST2B-piano-04-C5,piano,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-05-C1-S42,ST2B-piano-05-C1,piano,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-05-C2-S42,ST2B-piano-05-C2,piano,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-05-C3-S42,ST2B-piano-05-C3,piano,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-piano-05-C4-S42,ST2B-piano-05-C4,piano,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-piano-05-C5-S42,ST2B-piano-05-C5,piano,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-01-C1-S42,ST2B-pot-01-C1,pot,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-01-C2-S42,ST2B-pot-01-C2,pot,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-01-C3-S42,ST2B-pot-01-C3,pot,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-01-C4-S42,ST2B-pot-01-C4,pot,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-pot-01-C5-S42,ST2B-pot-01-C5,pot,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-02-C1-S42,ST2B-pot-02-C1,pot,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-02-C2-S42,ST2B-pot-02-C2,pot,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-02-C3-S42,ST2B-pot-02-C3,pot,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-pot-02-C4-S42,ST2B-pot-02-C4,pot,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-02-C5-S42,ST2B-pot-02-C5,pot,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-03-C1-S42,ST2B-pot-03-C1,pot,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-03-C2-S42,ST2B-pot-03-C2,pot,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-pot-03-C3-S42,ST2B-pot-03-C3,pot,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-03-C4-S42,ST2B-pot-03-C4,pot,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-03-C5-S42,ST2B-pot-03-C5,pot,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-04-C1-S42,ST2B-pot-04-C1,pot,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-pot-04-C2-S42,ST2B-pot-04-C2,pot,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-04-C3-S42,ST2B-pot-04-C3,pot,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-04-C4-S42,ST2B-pot-04-C4,pot,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-04-C5-S42,ST2B-pot-04-C5,pot,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-05-C1-S42,ST2B-pot-05-C1,pot,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-05-C2-S42,ST2B-pot-05-C2,pot,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-05-C3-S42,ST2B-pot-05-C3,pot,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-pot-05-C4-S42,ST2B-pot-05-C4,pot,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-pot-05-C5-S42,ST2B-pot-05-C5,pot,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-01-C1-S42,ST2B-sofa-01-C1,sofa,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-01-C2-S42,ST2B-sofa-01-C2,sofa,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-01-C3-S42,ST2B-sofa-01-C3,sofa,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-sofa-01-C4-S42,ST2B-sofa-01-C4,sofa,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-01-C5-S42,ST2B-sofa-01-C5,sofa,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-02-C1-S42,ST2B-sofa-02-C1,sofa,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-02-C2-S42,ST2B-sofa-02-C2,sofa,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-sofa-02-C3-S42,ST2B-sofa-02-C3,sofa,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-02-C4-S42,ST2B-sofa-02-C4,sofa,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-02-C5-S42,ST2B-sofa-02-C5,sofa,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-03-C1-S42,ST2B-sofa-03-C1,sofa,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-03-C2-S42,ST2B-sofa-03-C2,sofa,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-03-C3-S42,ST2B-sofa-03-C3,sofa,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-03-C4-S42,ST2B-sofa-03-C4,sofa,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-sofa-03-C5-S42,ST2B-sofa-03-C5,sofa,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-04-C1-S42,ST2B-sofa-04-C1,sofa,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-04-C2-S42,ST2B-sofa-04-C2,sofa,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-sofa-04-C3-S42,ST2B-sofa-04-C3,sofa,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-04-C4-S42,ST2B-sofa-04-C4,sofa,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-04-C5-S42,ST2B-sofa-04-C5,sofa,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-05-C1-S42,ST2B-sofa-05-C1,sofa,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-05-C2-S42,ST2B-sofa-05-C2,sofa,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-sofa-05-C3-S42,ST2B-sofa-05-C3,sofa,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-05-C4-S42,ST2B-sofa-05-C4,sofa,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-sofa-05-C5-S42,ST2B-sofa-05-C5,sofa,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-01-C1-S42,ST2B-table-01-C1,table,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-table-01-C2-S42,ST2B-table-01-C2,table,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-01-C3-S42,ST2B-table-01-C3,table,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-01-C4-S42,ST2B-table-01-C4,table,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-01-C5-S42,ST2B-table-01-C5,table,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-02-C1-S42,ST2B-table-02-C1,table,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-02-C2-S42,ST2B-table-02-C2,table,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-table-02-C3-S42,ST2B-table-02-C3,table,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-02-C4-S42,ST2B-table-02-C4,table,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-02-C5-S42,ST2B-table-02-C5,table,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-03-C1-S42,ST2B-table-03-C1,table,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-03-C2-S42,ST2B-table-03-C2,table,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-03-C3-S42,ST2B-table-03-C3,table,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-03-C4-S42,ST2B-table-03-C4,table,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-03-C5-S42,ST2B-table-03-C5,table,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-table-04-C1-S42,ST2B-table-04-C1,table,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-04-C2-S42,ST2B-table-04-C2,table,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-04-C3-S42,ST2B-table-04-C3,table,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-table-04-C4-S42,ST2B-table-04-C4,table,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-04-C5-S42,ST2B-table-04-C5,table,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-05-C1-S42,ST2B-table-05-C1,table,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-05-C2-S42,ST2B-table-05-C2,table,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-table-05-C3-S42,ST2B-table-05-C3,table,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-05-C4-S42,ST2B-table-05-C4,table,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-table-05-C5-S42,ST2B-table-05-C5,table,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-01-C1-S42,ST2B-tower-01-C1,tower,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-01-C2-S42,ST2B-tower-01-C2,tower,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-01-C3-S42,ST2B-tower-01-C3,tower,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-tower-01-C4-S42,ST2B-tower-01-C4,tower,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-01-C5-S42,ST2B-tower-01-C5,tower,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-02-C1-S42,ST2B-tower-02-C1,tower,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-02-C2-S42,ST2B-tower-02-C2,tower,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-02-C3-S42,ST2B-tower-02-C3,tower,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-tower-02-C4-S42,ST2B-tower-02-C4,tower,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-02-C5-S42,ST2B-tower-02-C5,tower,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-03-C1-S42,ST2B-tower-03-C1,tower,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-03-C2-S42,ST2B-tower-03-C2,tower,L2,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-tower-03-C3-S42,ST2B-tower-03-C3,tower,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-03-C4-S42,ST2B-tower-03-C4,tower,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-03-C5-S42,ST2B-tower-03-C5,tower,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-04-C1-S42,ST2B-tower-04-C1,tower,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-04-C2-S42,ST2B-tower-04-C2,tower,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-04-C3-S42,ST2B-tower-04-C3,tower,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-04-C4-S42,ST2B-tower-04-C4,tower,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-tower-04-C5-S42,ST2B-tower-04-C5,tower,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-05-C1-S42,ST2B-tower-05-C1,tower,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-05-C2-S42,ST2B-tower-05-C2,tower,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-05-C3-S42,ST2B-tower-05-C3,tower,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-05-C4-S42,ST2B-tower-05-C4,tower,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-tower-05-C5-S42,ST2B-tower-05-C5,tower,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-train-01-C1-S42,ST2B-train-01-C1,train,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-01-C2-S42,ST2B-train-01-C2,train,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-01-C3-S42,ST2B-train-01-C3,train,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-train-01-C4-S42,ST2B-train-01-C4,train,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-01-C5-S42,ST2B-train-01-C5,train,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-02-C1-S42,ST2B-train-02-C1,train,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-02-C2-S42,ST2B-train-02-C2,train,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-02-C3-S42,ST2B-train-02-C3,train,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-02-C4-S42,ST2B-train-02-C4,train,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-train-02-C5-S42,ST2B-train-02-C5,train,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-03-C1-S42,ST2B-train-03-C1,train,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-train-03-C2-S42,ST2B-train-03-C2,train,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-03-C3-S42,ST2B-train-03-C3,train,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-03-C4-S42,ST2B-train-03-C4,train,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-03-C5-S42,ST2B-train-03-C5,train,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-04-C1-S42,ST2B-train-04-C1,train,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-train-04-C2-S42,ST2B-train-04-C2,train,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-04-C3-S42,ST2B-train-04-C3,train,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-04-C4-S42,ST2B-train-04-C4,train,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-04-C5-S42,ST2B-train-04-C5,train,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-05-C1-S42,ST2B-train-05-C1,train,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-05-C2-S42,ST2B-train-05-C2,train,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-05-C3-S42,ST2B-train-05-C3,train,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-train-05-C4-S42,ST2B-train-05-C4,train,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-train-05-C5-S42,ST2B-train-05-C5,train,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-01-C1-S42,ST2B-vessel-01-C1,vessel,L1,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-vessel-01-C2-S42,ST2B-vessel-01-C2,vessel,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-01-C3-S42,ST2B-vessel-01-C3,vessel,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-01-C4-S42,ST2B-vessel-01-C4,vessel,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-01-C5-S42,ST2B-vessel-01-C5,vessel,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-02-C1-S42,ST2B-vessel-02-C1,vessel,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-02-C2-S42,ST2B-vessel-02-C2,vessel,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-02-C3-S42,ST2B-vessel-02-C3,vessel,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-02-C4-S42,ST2B-vessel-02-C4,vessel,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-02-C5-S42,ST2B-vessel-02-C5,vessel,L5,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-vessel-03-C1-S42,ST2B-vessel-03-C1,vessel,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-03-C2-S42,ST2B-vessel-03-C2,vessel,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-03-C3-S42,ST2B-vessel-03-C3,vessel,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-03-C4-S42,ST2B-vessel-03-C4,vessel,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-03-C5-S42,ST2B-vessel-03-C5,vessel,L5,42,True,unparseable,llama.cpp b12359 CUDA,complete,recovery_only_16384,not_found,not_found
+ST2B-vessel-04-C1-S42,ST2B-vessel-04-C1,vessel,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-04-C2-S42,ST2B-vessel-04-C2,vessel,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-04-C3-S42,ST2B-vessel-04-C3,vessel,L3,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-04-C4-S42,ST2B-vessel-04-C4,vessel,L4,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-vessel-04-C5-S42,ST2B-vessel-04-C5,vessel,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-05-C1-S42,ST2B-vessel-05-C1,vessel,L1,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-05-C2-S42,ST2B-vessel-05-C2,vessel,L2,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-05-C3-S42,ST2B-vessel-05-C3,vessel,L3,42,True,complete,llama.cpp b12359 CUDA,not_found,reuse_same_backend_8192,not_found,not_found
+ST2B-vessel-05-C4-S42,ST2B-vessel-05-C4,vessel,L4,42,False,not_found,,not_found,no_matching_job,not_found,not_found
+ST2B-vessel-05-C5-S42,ST2B-vessel-05-C5,vessel,L5,42,False,not_found,,not_found,no_matching_job,not_found,not_found

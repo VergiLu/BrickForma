@@ -1,0 +1,5436 @@
+{
+  "samples": 264,
+  "primary": {
+    "BrickForma": {
+      "records": 88,
+      "pinv": {
+        "n": 88,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 88,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 88,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 88,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    "BrickGPT": {
+      "records": 88,
+      "pinv": {
+        "n": 88,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 88,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 88,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 88,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    "BrickNet": {
+      "records": 88,
+      "pinv": {
+        "n": 88,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 88,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 88,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 88,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    }
+  },
+  "paired": {
+    "pinv": {
+      "common_prompts": 88,
+      "means": {
+        "BrickForma": 0.0,
+        "BrickGPT": 0.0,
+        "BrickNet": 0.0
+      },
+      "differences": {
+        "BrickGPT_minus_BrickForma": 0.0,
+        "BrickNet_minus_BrickForma": 0.0
+      }
+    },
+    "vqa": {
+      "common_prompts": 0,
+      "means": {
+        "BrickForma": null,
+        "BrickGPT": null,
+        "BrickNet": null
+      },
+      "differences": {
+        "BrickGPT_minus_BrickForma": null,
+        "BrickNet_minus_BrickForma": null
+      }
+    },
+    "pe": {
+      "common_prompts": 0,
+      "means": {
+        "BrickForma": null,
+        "BrickGPT": null,
+        "BrickNet": null
+      },
+      "differences": {
+        "BrickGPT_minus_BrickForma": null,
+        "BrickNet_minus_BrickForma": null
+      }
+    },
+    "siglip2": {
+      "common_prompts": 0,
+      "means": {
+        "BrickForma": null,
+        "BrickGPT": null,
+        "BrickNet": null
+      },
+      "differences": {
+        "BrickGPT_minus_BrickForma": null,
+        "BrickNet_minus_BrickForma": null
+      }
+    }
+  },
+  "by_category_level": [
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "basket",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "basket",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "basket",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "basket",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "basket",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "basket",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "basket",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "basket",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "basket",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bed",
+      "level": "L3",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bed",
+      "level": "L3",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bed",
+      "level": "L3",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bed",
+      "level": "L1",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bed",
+      "level": "L1",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bed",
+      "level": "L1",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bench",
+      "level": "L1",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bench",
+      "level": "L1",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bench",
+      "level": "L1",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bench",
+      "level": "L5",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bench",
+      "level": "L5",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bench",
+      "level": "L5",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bench",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bench",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bench",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bench",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bench",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bench",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bookshelf",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bookshelf",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bookshelf",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bookshelf",
+      "level": "L3",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bookshelf",
+      "level": "L3",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bookshelf",
+      "level": "L3",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bookshelf",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bookshelf",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bookshelf",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bottle",
+      "level": "L3",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bottle",
+      "level": "L3",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bottle",
+      "level": "L3",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bowl",
+      "level": "L1",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bowl",
+      "level": "L1",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bowl",
+      "level": "L1",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bowl",
+      "level": "L2",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bowl",
+      "level": "L2",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bowl",
+      "level": "L2",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bowl",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bowl",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bowl",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bowl",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bowl",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bowl",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bus",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bus",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bus",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "bus",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "bus",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "bus",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "camera",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "camera",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "camera",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "camera",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "camera",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "camera",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "car",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "car",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "car",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "chair",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "chair",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "chair",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "chair",
+      "level": "L1",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "chair",
+      "level": "L1",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "chair",
+      "level": "L1",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "chair",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "chair",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "chair",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "guitar",
+      "level": "L2",
+      "records": 3,
+      "pinv": {
+        "n": 3,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "guitar",
+      "level": "L2",
+      "records": 3,
+      "pinv": {
+        "n": 3,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "guitar",
+      "level": "L2",
+      "records": 3,
+      "pinv": {
+        "n": 3,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "guitar",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "guitar",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "guitar",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "guitar",
+      "level": "L5",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "guitar",
+      "level": "L5",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "guitar",
+      "level": "L5",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "guitar",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "guitar",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "guitar",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "jar",
+      "level": "L1",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "jar",
+      "level": "L1",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "jar",
+      "level": "L1",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "jar",
+      "level": "L3",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "jar",
+      "level": "L3",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "jar",
+      "level": "L3",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "jar",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "jar",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "jar",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "mug",
+      "level": "L2",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "mug",
+      "level": "L2",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "mug",
+      "level": "L2",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "mug",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "mug",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "mug",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "mug",
+      "level": "L1",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "mug",
+      "level": "L1",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "mug",
+      "level": "L1",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "mug",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "mug",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "mug",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "mug",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "mug",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "mug",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "piano",
+      "level": "L1",
+      "records": 4,
+      "pinv": {
+        "n": 4,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 4,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 4,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 4,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "piano",
+      "level": "L1",
+      "records": 4,
+      "pinv": {
+        "n": 4,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 4,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 4,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 4,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "piano",
+      "level": "L1",
+      "records": 4,
+      "pinv": {
+        "n": 4,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 4,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 4,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 4,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "piano",
+      "level": "L2",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "piano",
+      "level": "L2",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "piano",
+      "level": "L2",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "piano",
+      "level": "L3",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "piano",
+      "level": "L3",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "piano",
+      "level": "L3",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "piano",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "piano",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "piano",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "piano",
+      "level": "L5",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "piano",
+      "level": "L5",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "piano",
+      "level": "L5",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "pot",
+      "level": "L2",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "pot",
+      "level": "L2",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "pot",
+      "level": "L2",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "pot",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "pot",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "pot",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "sofa",
+      "level": "L1",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "sofa",
+      "level": "L1",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "sofa",
+      "level": "L1",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "sofa",
+      "level": "L2",
+      "records": 3,
+      "pinv": {
+        "n": 3,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "sofa",
+      "level": "L2",
+      "records": 3,
+      "pinv": {
+        "n": 3,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "sofa",
+      "level": "L2",
+      "records": 3,
+      "pinv": {
+        "n": 3,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "sofa",
+      "level": "L4",
+      "records": 3,
+      "pinv": {
+        "n": 3,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "sofa",
+      "level": "L4",
+      "records": 3,
+      "pinv": {
+        "n": 3,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "sofa",
+      "level": "L4",
+      "records": 3,
+      "pinv": {
+        "n": 3,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "sofa",
+      "level": "L5",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "sofa",
+      "level": "L5",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "sofa",
+      "level": "L5",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "sofa",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "sofa",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "sofa",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "table",
+      "level": "L3",
+      "records": 3,
+      "pinv": {
+        "n": 3,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "table",
+      "level": "L3",
+      "records": 3,
+      "pinv": {
+        "n": 3,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "table",
+      "level": "L3",
+      "records": 3,
+      "pinv": {
+        "n": 3,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 3,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "table",
+      "level": "L1",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "table",
+      "level": "L1",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "table",
+      "level": "L1",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "table",
+      "level": "L2",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "table",
+      "level": "L2",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "table",
+      "level": "L2",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "table",
+      "level": "L4",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "table",
+      "level": "L4",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "table",
+      "level": "L4",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "tower",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "tower",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "tower",
+      "level": "L2",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "train",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "train",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "train",
+      "level": "L5",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "train",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "train",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "train",
+      "level": "L4",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "vessel",
+      "level": "L4",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "vessel",
+      "level": "L4",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "vessel",
+      "level": "L4",
+      "records": 2,
+      "pinv": {
+        "n": 2,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 2,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickForma",
+      "variant": "refined",
+      "primary": true,
+      "category": "vessel",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickGPT",
+      "variant": "raw",
+      "primary": true,
+      "category": "vessel",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    },
+    {
+      "system": "BrickNet",
+      "variant": "raw_collision_on",
+      "primary": true,
+      "category": "vessel",
+      "level": "L3",
+      "records": 1,
+      "pinv": {
+        "n": 1,
+        "missing": 0,
+        "mean": 0.0
+      },
+      "vqa": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pe": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "siglip2": {
+        "n": 0,
+        "missing": 1,
+        "mean": null
+      },
+      "pinv_micro": 0.0
+    }
+  ],
+  "protocol": {
+    "structure": "pinv_file_order, original BrickNet 0.1.0 inset collision kernel; original generation order not verified; no fixed-edge exemptions",
+    "image_scores": "Eight fixed views, max per model then arithmetic mean; no best-of-N sample selection",
+    "rendering": "Shared actual inset part surfaces, orthographic CPU rasterizer, 512px, 25-degree elevation, 45-degree azimuth steps, uniform yellow",
+    "color": "Uniform display color; no claim of generated-color accuracy",
+    "original_paper_reproduction": false,
+    "old_run_scores_mixed": false,
+    "primary": "Same prompt and seed, BrickForma refined / BrickGPT original / BrickNet collision-on"
+  },
+  "paired_by_level": {
+    "L1": {
+      "pinv": {
+        "common_prompts": 15,
+        "means": {
+          "BrickForma": 0.0,
+          "BrickGPT": 0.0,
+          "BrickNet": 0.0
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": 0.0,
+          "BrickNet_minus_BrickForma": 0.0
+        }
+      },
+      "vqa": {
+        "common_prompts": 0,
+        "means": {
+          "BrickForma": null,
+          "BrickGPT": null,
+          "BrickNet": null
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": null,
+          "BrickNet_minus_BrickForma": null
+        }
+      },
+      "pe": {
+        "common_prompts": 0,
+        "means": {
+          "BrickForma": null,
+          "BrickGPT": null,
+          "BrickNet": null
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": null,
+          "BrickNet_minus_BrickForma": null
+        }
+      },
+      "siglip2": {
+        "common_prompts": 0,
+        "means": {
+          "BrickForma": null,
+          "BrickGPT": null,
+          "BrickNet": null
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": null,
+          "BrickNet_minus_BrickForma": null
+        }
+      }
+    },
+    "L2": {
+      "pinv": {
+        "common_prompts": 23,
+        "means": {
+          "BrickForma": 0.0,
+          "BrickGPT": 0.0,
+          "BrickNet": 0.0
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": 0.0,
+          "BrickNet_minus_BrickForma": 0.0
+        }
+      },
+      "vqa": {
+        "common_prompts": 0,
+        "means": {
+          "BrickForma": null,
+          "BrickGPT": null,
+          "BrickNet": null
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": null,
+          "BrickNet_minus_BrickForma": null
+        }
+      },
+      "pe": {
+        "common_prompts": 0,
+        "means": {
+          "BrickForma": null,
+          "BrickGPT": null,
+          "BrickNet": null
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": null,
+          "BrickNet_minus_BrickForma": null
+        }
+      },
+      "siglip2": {
+        "common_prompts": 0,
+        "means": {
+          "BrickForma": null,
+          "BrickGPT": null,
+          "BrickNet": null
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": null,
+          "BrickNet_minus_BrickForma": null
+        }
+      }
+    },
+    "L3": {
+      "pinv": {
+        "common_prompts": 19,
+        "means": {
+          "BrickForma": 0.0,
+          "BrickGPT": 0.0,
+          "BrickNet": 0.0
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": 0.0,
+          "BrickNet_minus_BrickForma": 0.0
+        }
+      },
+      "vqa": {
+        "common_prompts": 0,
+        "means": {
+          "BrickForma": null,
+          "BrickGPT": null,
+          "BrickNet": null
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": null,
+          "BrickNet_minus_BrickForma": null
+        }
+      },
+      "pe": {
+        "common_prompts": 0,
+        "means": {
+          "BrickForma": null,
+          "BrickGPT": null,
+          "BrickNet": null
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": null,
+          "BrickNet_minus_BrickForma": null
+        }
+      },
+      "siglip2": {
+        "common_prompts": 0,
+        "means": {
+          "BrickForma": null,
+          "BrickGPT": null,
+          "BrickNet": null
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": null,
+          "BrickNet_minus_BrickForma": null
+        }
+      }
+    },
+    "L4": {
+      "pinv": {
+        "common_prompts": 16,
+        "means": {
+          "BrickForma": 0.0,
+          "BrickGPT": 0.0,
+          "BrickNet": 0.0
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": 0.0,
+          "BrickNet_minus_BrickForma": 0.0
+        }
+      },
+      "vqa": {
+        "common_prompts": 0,
+        "means": {
+          "BrickForma": null,
+          "BrickGPT": null,
+          "BrickNet": null
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": null,
+          "BrickNet_minus_BrickForma": null
+        }
+      },
+      "pe": {
+        "common_prompts": 0,
+        "means": {
+          "BrickForma": null,
+          "BrickGPT": null,
+          "BrickNet": null
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": null,
+          "BrickNet_minus_BrickForma": null
+        }
+      },
+      "siglip2": {
+        "common_prompts": 0,
+        "means": {
+          "BrickForma": null,
+          "BrickGPT": null,
+          "BrickNet": null
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": null,
+          "BrickNet_minus_BrickForma": null
+        }
+      }
+    },
+    "L5": {
+      "pinv": {
+        "common_prompts": 15,
+        "means": {
+          "BrickForma": 0.0,
+          "BrickGPT": 0.0,
+          "BrickNet": 0.0
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": 0.0,
+          "BrickNet_minus_BrickForma": 0.0
+        }
+      },
+      "vqa": {
+        "common_prompts": 0,
+        "means": {
+          "BrickForma": null,
+          "BrickGPT": null,
+          "BrickNet": null
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": null,
+          "BrickNet_minus_BrickForma": null
+        }
+      },
+      "pe": {
+        "common_prompts": 0,
+        "means": {
+          "BrickForma": null,
+          "BrickGPT": null,
+          "BrickNet": null
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": null,
+          "BrickNet_minus_BrickForma": null
+        }
+      },
+      "siglip2": {
+        "common_prompts": 0,
+        "means": {
+          "BrickForma": null,
+          "BrickGPT": null,
+          "BrickNet": null
+        },
+        "differences": {
+          "BrickGPT_minus_BrickForma": null,
+          "BrickNet_minus_BrickForma": null
+        }
+      }
+    }
+  }
+}

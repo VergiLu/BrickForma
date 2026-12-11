@@ -1,0 +1,43 @@
+{
+  "instances": [
+    {
+      "export_index": 1,
+      "part_stem": "87580",
+      "matrix_ldu": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "original_part": "87580",
+      "color": "179"
+    }
+  ],
+  "order_provenance": "LDraw file record order; original generation order unverified",
+  "up_axis": "LDraw -Y",
+  "source_up": [
+    0,
+    -1,
+    0
+  ]
+}

@@ -1,0 +1,32 @@
+\begin{table}[tb]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{0.90}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Measure (110 matched pairs) & Raw & Refined \\
+\midrule
+\multicolumn{3}{@{}l}%{\emph{Geometric export audit}} \\
+{\emph{Connectivity and geometry}} \\
+Single stud component & 18/110 & 110/110 \\
+Mean stud components & 4.29 & 1.00 \\
+No body-cell overlap & 100/110 & 110/110 \\
+Voxel unions %(trans.-aligned) 
+& \multicolumn{2}{c@{}}{110/110} \\
+\midrule
+\multicolumn{3}{@{}l}%{\emph{Validity, alignment, and part count}} \\
+{\emph{Validity and alignment}}\\
+$P_{\mathrm{inv}}$ $\downarrow$ & 0.1897\% & 0.0000\% \\
+VQAScore $\uparrow$ & 0.2065 & 0.2071 \\
+PE $\uparrow$ & 0.1858 & 0.1859 \\
+SigLIP2 $\uparrow$ & 0.1379 & 0.1261 \\
+% Mean parts & 178.7 & 421.2 \\
+%xiao
+Mean No. Bricks per layout & 178.7 & 421.2 \\
+\bottomrule
+\end{tabular}
+\caption{Geometric export audit and alignment comparison on 110 matched raw/refined BrickForma pairs from the earlier cohort. Each pair shares the same prompt, model identifier, and caption.}
+\label{tab:export-audit}
+\label{tab:raw-refined}
+\end{table}

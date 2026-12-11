@@ -1,0 +1,28 @@
+\begin{table}[tb]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{0.94}
+\begin{tabular}{@{}crrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{BrickGPT}
+  & \multicolumn{2}{c}{BrickForma} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Lvl & $N$
+& \shortstack{Brick\\rejections}
+& \shortstack{Prefix\\rollbacks}
+& \shortstack{Brick\\rejections}
+& \shortstack{Full-model\\regen.$^{\dagger}$} \\
+\midrule
+L1 & 105 & 10,877 & 451 & 0 & 7  \\
+L2 & 105 &  6,970 & 372 & 0 & 11 \\
+L3 & 105 & 19,493 & 603 & 0 & 12 \\
+L4 & 105 &  5,630 & 432 & 0 & 10 \\
+L5 & 105 &  8,374 & 470 & 0 & 14 \\
+\midrule
+\textbf{Total} & \textbf{525} & \textbf{51,344} & \textbf{2,328} & \textbf{0} & \textbf{54} \\
+\bottomrule
+\end{tabular}
+\caption{Rejection and regeneration counts across 525 prompts by level. BrickForma uses no per-brick rejection sampling. $^{\dagger}$54 completed refinement regenerations (46 accepted, 8 rejected; excluding initial outputs and one interrupted run; original retries unrecorded). Prefix rollbacks and full-model regenerations differ in granularity.}
+\label{tab:retry-level}
+\end{table}

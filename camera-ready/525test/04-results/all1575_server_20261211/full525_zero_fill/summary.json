@@ -1,0 +1,394 @@
+{
+  "overall": {
+    "BrickForma": {
+      "n": 525,
+      "means": {
+        "pinv": 0.0005245395960910218,
+        "vqa": 0.3947866677834342,
+        "pe": 0.16980822492213477,
+        "siglip2": 0.13865994600497852
+      },
+      "imputed": {
+        "pinv": 0,
+        "vqa": 0,
+        "pe": 0,
+        "siglip2": 0
+      },
+      "observed_zero_pinv": 502,
+      "variants": {
+        "raw_truncated_partial": 39,
+        "refined": 456,
+        "raw_truncated": 1,
+        "raw_refine_failed": 28,
+        "raw_unparseable_partial": 1
+      }
+    },
+    "BrickGPT": {
+      "n": 525,
+      "means": {
+        "pinv": 0.0,
+        "vqa": 0.36033895767643115,
+        "pe": 0.16489737283615838,
+        "siglip2": 0.14029005543414788
+      },
+      "imputed": {
+        "pinv": 0,
+        "vqa": 0,
+        "pe": 0,
+        "siglip2": 0
+      },
+      "observed_zero_pinv": 525,
+      "variants": {
+        "raw": 525
+      }
+    },
+    "BrickNet": {
+      "n": 525,
+      "means": {
+        "pinv": 0.17734486623327506,
+        "vqa": 0.18628481567534652,
+        "pe": 0.14936188345863705,
+        "siglip2": 0.07731719881831536
+      },
+      "imputed": {
+        "pinv": 1,
+        "vqa": 1,
+        "pe": 1,
+        "siglip2": 1
+      },
+      "observed_zero_pinv": 129,
+      "variants": {
+        "raw_collision_rejected": 214,
+        "raw_collision_on": 98,
+        "raw_truncated_partial": 190,
+        "raw_unparseable_partial": 22,
+        "raw_unparseable_unscoreable": 1
+      }
+    }
+  },
+  "by_level": {
+    "L1": {
+      "BrickForma": {
+        "n": 105,
+        "means": {
+          "pinv": 0.00037732762954833057,
+          "vqa": 0.32667428655106395,
+          "pe": 0.17080780750229246,
+          "siglip2": 0.08423645450747776
+        },
+        "imputed": {
+          "pinv": 0,
+          "vqa": 0,
+          "pe": 0,
+          "siglip2": 0
+        },
+        "observed_zero_pinv": 101,
+        "variants": {
+          "raw_truncated_partial": 9,
+          "refined": 91,
+          "raw_refine_failed": 4,
+          "raw_unparseable_partial": 1
+        }
+      },
+      "BrickGPT": {
+        "n": 105,
+        "means": {
+          "pinv": 0.0,
+          "vqa": 0.2780379131170256,
+          "pe": 0.16272438906487965,
+          "siglip2": 0.09529450675027912
+        },
+        "imputed": {
+          "pinv": 0,
+          "vqa": 0,
+          "pe": 0,
+          "siglip2": 0
+        },
+        "observed_zero_pinv": 105,
+        "variants": {
+          "raw": 105
+        }
+      },
+      "BrickNet": {
+        "n": 105,
+        "means": {
+          "pinv": 0.18686391483975098,
+          "vqa": 0.1325524208991001,
+          "pe": 0.14198511966637203,
+          "siglip2": 0.04677232354717226
+        },
+        "imputed": {
+          "pinv": 0,
+          "vqa": 0,
+          "pe": 0,
+          "siglip2": 0
+        },
+        "observed_zero_pinv": 24,
+        "variants": {
+          "raw_collision_rejected": 38,
+          "raw_truncated_partial": 47,
+          "raw_collision_on": 15,
+          "raw_unparseable_partial": 5
+        }
+      }
+    },
+    "L2": {
+      "BrickForma": {
+        "n": 105,
+        "means": {
+          "pinv": 0.00032084125613055837,
+          "vqa": 0.40171969674882435,
+          "pe": 0.16577721529063724,
+          "siglip2": 0.1070287248638033
+        },
+        "imputed": {
+          "pinv": 0,
+          "vqa": 0,
+          "pe": 0,
+          "siglip2": 0
+        },
+        "observed_zero_pinv": 101,
+        "variants": {
+          "raw_truncated_partial": 7,
+          "refined": 93,
+          "raw_refine_failed": 5
+        }
+      },
+      "BrickGPT": {
+        "n": 105,
+        "means": {
+          "pinv": 0.0,
+          "vqa": 0.38430601301508777,
+          "pe": 0.1637212898759615,
+          "siglip2": 0.13682566888049433
+        },
+        "imputed": {
+          "pinv": 0,
+          "vqa": 0,
+          "pe": 0,
+          "siglip2": 0
+        },
+        "observed_zero_pinv": 105,
+        "variants": {
+          "raw": 105
+        }
+      },
+      "BrickNet": {
+        "n": 105,
+        "means": {
+          "pinv": 0.15381120534244058,
+          "vqa": 0.1794385901122864,
+          "pe": 0.14829255860476268,
+          "siglip2": 0.05631439370752142
+        },
+        "imputed": {
+          "pinv": 0,
+          "vqa": 0,
+          "pe": 0,
+          "siglip2": 0
+        },
+        "observed_zero_pinv": 33,
+        "variants": {
+          "raw_collision_on": 24,
+          "raw_collision_rejected": 47,
+          "raw_truncated_partial": 28,
+          "raw_unparseable_partial": 6
+        }
+      }
+    },
+    "L3": {
+      "BrickForma": {
+        "n": 105,
+        "means": {
+          "pinv": 0.0001342898791148135,
+          "vqa": 0.42318926581092886,
+          "pe": 0.16439830660820007,
+          "siglip2": 0.13403902332954876
+        },
+        "imputed": {
+          "pinv": 0,
+          "vqa": 0,
+          "pe": 0,
+          "siglip2": 0
+        },
+        "observed_zero_pinv": 101,
+        "variants": {
+          "refined": 92,
+          "raw_truncated_partial": 9,
+          "raw_refine_failed": 4
+        }
+      },
+      "BrickGPT": {
+        "n": 105,
+        "means": {
+          "pinv": 0.0,
+          "vqa": 0.38109538335231175,
+          "pe": 0.16311395189591815,
+          "siglip2": 0.11509436377058445
+        },
+        "imputed": {
+          "pinv": 0,
+          "vqa": 0,
+          "pe": 0,
+          "siglip2": 0
+        },
+        "observed_zero_pinv": 105,
+        "variants": {
+          "raw": 105
+        }
+      },
+      "BrickNet": {
+        "n": 105,
+        "means": {
+          "pinv": 0.17844896942425778,
+          "vqa": 0.21393796265003315,
+          "pe": 0.14771404032196317,
+          "siglip2": 0.0668505928512199
+        },
+        "imputed": {
+          "pinv": 1,
+          "vqa": 1,
+          "pe": 1,
+          "siglip2": 1
+        },
+        "observed_zero_pinv": 24,
+        "variants": {
+          "raw_collision_rejected": 46,
+          "raw_collision_on": 20,
+          "raw_truncated_partial": 33,
+          "raw_unparseable_partial": 5,
+          "raw_unparseable_unscoreable": 1
+        }
+      }
+    },
+    "L4": {
+      "BrickForma": {
+        "n": 105,
+        "means": {
+          "pinv": 0.00036230212280285973,
+          "vqa": 0.42776899130216667,
+          "pe": 0.17114171059358688,
+          "siglip2": 0.14044466870445932
+        },
+        "imputed": {
+          "pinv": 0,
+          "vqa": 0,
+          "pe": 0,
+          "siglip2": 0
+        },
+        "observed_zero_pinv": 102,
+        "variants": {
+          "refined": 90,
+          "raw_truncated": 1,
+          "raw_truncated_partial": 7,
+          "raw_refine_failed": 7
+        }
+      },
+      "BrickGPT": {
+        "n": 105,
+        "means": {
+          "pinv": 0.0,
+          "vqa": 0.3828102076101502,
+          "pe": 0.16257189207133793,
+          "siglip2": 0.11857705544439476
+        },
+        "imputed": {
+          "pinv": 0,
+          "vqa": 0,
+          "pe": 0,
+          "siglip2": 0
+        },
+        "observed_zero_pinv": 105,
+        "variants": {
+          "raw": 105
+        }
+      },
+      "BrickNet": {
+        "n": 105,
+        "means": {
+          "pinv": 0.17389780777460578,
+          "vqa": 0.2208140298572159,
+          "pe": 0.15030931553670338,
+          "siglip2": 0.07263855435498574
+        },
+        "imputed": {
+          "pinv": 0,
+          "vqa": 0,
+          "pe": 0,
+          "siglip2": 0
+        },
+        "observed_zero_pinv": 25,
+        "variants": {
+          "raw_truncated_partial": 42,
+          "raw_unparseable_partial": 3,
+          "raw_collision_rejected": 41,
+          "raw_collision_on": 19
+        }
+      }
+    },
+    "L5": {
+      "BrickForma": {
+        "n": 105,
+        "means": {
+          "pinv": 0.0014279370928585466,
+          "vqa": 0.3945810985041871,
+          "pe": 0.17691608461595718,
+          "siglip2": 0.22755085861960347
+        },
+        "imputed": {
+          "pinv": 0,
+          "vqa": 0,
+          "pe": 0,
+          "siglip2": 0
+        },
+        "observed_zero_pinv": 97,
+        "variants": {
+          "refined": 90,
+          "raw_truncated_partial": 7,
+          "raw_refine_failed": 8
+        }
+      },
+      "BrickGPT": {
+        "n": 105,
+        "means": {
+          "pinv": 0.0,
+          "vqa": 0.3754452712875805,
+          "pe": 0.17235534127269472,
+          "siglip2": 0.23565868232498674
+        },
+        "imputed": {
+          "pinv": 0,
+          "vqa": 0,
+          "pe": 0,
+          "siglip2": 0
+        },
+        "observed_zero_pinv": 105,
+        "variants": {
+          "raw": 105
+        }
+      },
+      "BrickNet": {
+        "n": 105,
+        "means": {
+          "pinv": 0.19370243378532015,
+          "vqa": 0.18468107485809707,
+          "pe": 0.15850838316338403,
+          "siglip2": 0.14401012963067744
+        },
+        "imputed": {
+          "pinv": 0,
+          "vqa": 0,
+          "pe": 0,
+          "siglip2": 0
+        },
+        "observed_zero_pinv": 23,
+        "variants": {
+          "raw_collision_rejected": 42,
+          "raw_truncated_partial": 40,
+          "raw_collision_on": 20,
+          "raw_unparseable_partial": 3
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "input_sha256": "b87e8218d25d02aaa392e224d0eaaabf64b837648195ac047ece868b524f32ec",
+  "backend": "bricknet-0.1.0 original inset MeshLib kernel",
+  "metric": "pinv_file_order",
+  "catalog_sha256": "fe91c00bb583ee10f95face7e324796454a9b3a39170eca2eca3613411549f47",
+  "source_sha256": "3cda6e1c2831b96358accbdb650db82fbbaba7e2268e629418d242207df8f48d",
+  "signature": "99c5db06c6fb3a5dd41b822262f7464ed83eb9eb90511259f9bd6758b04b8fae"
+}

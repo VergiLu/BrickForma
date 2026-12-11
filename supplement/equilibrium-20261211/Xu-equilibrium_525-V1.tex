@@ -1,0 +1,23 @@
+% Auto-generated from Appendix A gravity_audit.py on the 525 shared prompts
+\begin{table}[tb]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Appendix~A Equilibrium Metric (525 prompts) & BrickForma (Ref.) & BrickGPT \\
+\midrule
+Single grounded stud component & 100.0\% & 43.8\% \\
+Positive tipping margin ($>0$) & 98.3\% & 85.0\% \\
+Compression-only equilibrium ($0$\,N/stud) & 2.5\% & 11.4\% \\
+Clutch-assisted LP feasible & 98.3\% & 81.9\% \\
+\quad Required clutch $\le 0.10$\,N/stud & 59.4\% & 49.7\% \\
+\quad Required clutch $\le 0.50$\,N/stud & 85.3\% & 70.1\% \\
+\quad Required clutch $\le 0.98$\,N/stud$^*$ & 90.3\% & 76.2\% \\
+Median / P95 required clutch (N/stud) & 0.068 / 1.680 & 0.066 / 1.177 \\
+\bottomrule
+\end{tabular}
+\caption{Contact-based static equilibrium screening (Appendix~\ref{app:dataset}) on the 525 shared prompts for final refined BrickForma ($48^3$) and BrickGPT ($20^3$) assemblies under identical unanchored-ground mass and stud-contact equations. $^*0.98$\,N/stud is a nominal sensitivity threshold for this vertical-force LP, not a validated clutch limit or equivalent parameter in BrickGPT. Percentages use all prompts; demand quantiles use finite solutions only.}
+\label{tab:equilibrium-525}
+\end{table}

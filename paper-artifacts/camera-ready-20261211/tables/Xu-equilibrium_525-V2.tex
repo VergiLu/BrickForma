@@ -1,0 +1,29 @@
+% Camera-Ready Table: Appendix A Static Equilibrium Screening (V2 by Xu)
+% Verified against BrickForma-equilibrium-525-verified.zip (commit bc3a1aa7, gravity_contact_equilibrium_q3_v2, SciPy 1.16.3).
+\begin{table}[tb]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{0.95}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Equilibrium metric ($n=525$) & BrickForma (Ref.) & BrickGPT \\
+\midrule
+Single grounded stud component & \textbf{100.0\%} & 43.8\% \\
+All components grounded & \textbf{100.0\%} & 85.7\% \\
+Positive tipping margin ($>0$) & \textbf{98.3\%} & 85.0\% \\
+Compression-only final ($0$\,N/stud) & 2.5\% & \textbf{11.4\%} \\
+\quad Completed-layer prefix pass & 1.0\% & \textbf{8.6\%} \\
+Clutch-assisted LP feasible & \textbf{98.3\%} & 81.9\% \\
+\quad Required clutch $\le 0.10$\,N/stud & \textbf{59.4\%} & 49.7\% \\
+\quad Required clutch $\le 0.50$\,N/stud & \textbf{85.3\%} & 70.1\% \\
+\quad Required clutch $\le 0.98$\,N/stud$^*$ & \textbf{90.3\%} & 76.2\% \\
+\quad Required clutch $\le 2.00$\,N/stud & \textbf{93.5\%} & 79.6\% \\
+Median / P95 required clutch (N/stud) & 0.068 / 1.680 & 0.066 / 1.177 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Contact-based self-weight static equilibrium screening (Appendix~\ref{app:dataset}) on the 525 matched prompts comparing final refined BrickForma ($48^3$: 34 retained, 445 retiled, 46 regenerated; two grid-clipped) and BrickGPT ($20^3$) pipeline outputs under identical unanchored-ground mass and stud-contact equations. Percentages use all 525 prompts per system; clutch-assisted feasibility includes zero-tension cases, and demand quantiles use finite feasible solutions only (516 vs.\ 430). For BrickGPT, 75 layouts contain ungrounded components (tipping margin not assessed), 4 fail tipping margin, and 16 are LP-inconclusive; for BrickForma, 9 fail tipping margin. $^*0.98$\,N/stud is a nominal sensitivity point for this vertical-force LP, not a calibrated physical stability certificate.}
+\label{tab:equilibrium-525}
+\end{table}

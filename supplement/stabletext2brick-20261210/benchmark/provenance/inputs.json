@@ -1,0 +1,29 @@
+{
+  "archives": {
+    "BrickGPT_Test_L1-L5_525_Handoff.zip": "9290f280b239ff398424011aba5f2680243c990ddd4b8825a980e8c088e1d8d9",
+    "Brick_L1-L5_Server_Rerun_20261208.zip": "165c87261fd8b9ef7987e1be96af53f432277834b3c6f4cbecb79499834a8d9d"
+  },
+  "jobs_sha256": "9516465f5a41eda3ddfd0b3ef1e4a3e74f0d5f624b370f4807c8d0a1f03db1b7",
+  "counts_by_system": {
+    "BrickForma": {
+      "reuse": 95,
+      "run": 430
+    },
+    "BrickGPT": {
+      "reuse": 0,
+      "run": 525
+    },
+    "BrickNet": {
+      "reuse": 0,
+      "run": 525
+    }
+  },
+  "bricknet_collision_filter": {
+    "enabled": true,
+    "reference": "bricknet 0.1.0 score.check_tree",
+    "stage": "before LDraw export",
+    "attempts_per_job": 1
+  },
+  "dataset": "StableText2Brick test",
+  "revision": "fd4c7b12cf925325665b7d1117615a18f1296b7a"
+}

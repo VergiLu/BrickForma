@@ -1,0 +1,8 @@
+{
+  "metric": "pinv_file_order",
+  "scored": 1574,
+  "missing": 0,
+  "pinv_macro": 0.05932747017815577,
+  "pinv_micro": 0.0162817932098932,
+  "original_generation_order_verified": false
+}

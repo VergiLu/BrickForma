@@ -1,0 +1,11 @@
+{
+  "commit": "bc3a1aa7854063d0ce001dc260b1cff245d195cb",
+  "gravity_blob": "0e24e6f674135aea83ffb34ba23a70d4b0070dea",
+  "gravity_version": "gravity_contact_equilibrium_q3_v2",
+  "scipy_version": "1.16.3",
+  "model_counts": {
+    "BrickForma": 525,
+    "BrickGPT": 525
+  },
+  "interpretation": "Computational self-weight equilibrium only. Clutch capacity uncalibrated; not physical validation."
+}
