@@ -1,2 +1,0 @@
-A small box camera.
-一台小方箱相机。

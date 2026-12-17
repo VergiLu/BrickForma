@@ -1,2 +1,0 @@
-A basic chair carrying a flat backrest.
-一把基础椅子,靠背平坦。

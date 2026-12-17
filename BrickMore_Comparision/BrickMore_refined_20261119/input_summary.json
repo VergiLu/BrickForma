@@ -1,8 +1,0 @@
-{
-  "total": 525,
-  "counts": {
-    "already_single_stud_component": 35,
-    "requires_refinement": 490,
-    "disconnected_target": 20
-  }
-}

@@ -1,48 +1,120 @@
-# BrickForma
-Reference artifacts for **BrickForma: Crystallizing LLM Geometric Knowledge into Small Models for Text-to-Brick Assembly**.
+<div align="center">
 
-BrickForma turns text into rectangular brick placements on a 48³ grid. The paper evaluates raw text-to-brick outputs and reports separate geometric refinement and physical-screening analyses. The paper tables here refer to the `v11-20/main-v3.tex` camera-ready source in the December 11 manuscript export.
+# BrickForma: Crystallizing LLM Geometric Knowledge into Small Models for Text-to-Brick Assembly
 
-| Artifact | Location and scope |
-| --- | --- |
-| Main benchmark, 525 prompts, three systems | [Paper scores and summary](paper-artifacts/data/20261117/). There are 1,575 scored exports. The 260 bf16 and 265 Q8_0 BrickForma exports are identified in the CSV. The respective input bundles contain [the 265-prompt cohort plus baseline data](Deploy/build/comparison_20261116/BrickMoreComparison_20261116/) and [the supplemental BrickForma exports](Deploy/build/brickmore_A260_20261117/BrickMore_A260_20261117/). BrickNet collision filtering was disabled for the main benchmark. |
-| Refined main-benchmark outputs | [Final LDraw files, run manifests and repair decisions](BrickMore_Comparision/BrickMore_refined_20261119/), [scoring inputs](Deploy/build/brickmore_refined525_20261119/BrickMore_Refined525_20261119/) and [metric journals](camera-ready/05-analysis/supporting-data/20261119-refined-scores/). Recovery logs retained as structured records describe cases where a new seed was needed. |
-| Separate 525-prompt connectivity diagnostic | [Archived outputs, prompts, manifests and diagnostics](brickmore48_eval_630/). The archive also includes the 105 first-batch prompts. Those 105 records are outside the 525-prompt diagnostic denominator. |
-| Earlier 114-prompt comparison and 110-pair audit | [Paper scoring inputs](paper-artifacts/data/level_inputs/) and [archived experiment reports](Results/three_model_comparison_20261111/). The paired results are scoped to the delivered raw/refined pairs. |
-| Untuned Qwen3-1.7B, 260 matched prompts | [Paired table](paper-artifacts/data/untuned_qwen_260.csv), [evaluation inputs](Deploy/build/qwen_AB_20261117/QwenComparison_20261117/) and [audit](Results/qwen_analysis_20261117/). The table includes the 180 outputs assigned zero alignment scores. |
-| Bootstrap, batch breakdown, collision rates and rollback | [December 11 paper figures and tables](paper-artifacts/camera-ready-20261211/) and [December analysis scripts](camera-ready/05-analysis/20261206-camera-ready-analysis/). The collision-rate analysis groups whole outputs by brick count. |
-| Static equilibrium, 525 matched prompts | [Per-layout results, summary, Colab notebook and pinned gravity source](supplement/equilibrium-20261211/) for 525 final BrickForma and 525 BrickGPT layouts. Self-weight LP covers grounding, tipping margin, zero-tension and clutch-assisted equilibrium. |
-| Latest StableText2Brick comparison, 525 prompts per system | [Figures and zero-filled scores](camera-ready/525test/04-results/all1575_server_20261211/full525_zero_fill/), [server scoring journals](camera-ready/525test/04-results/all1575_server_20261211/all1575_full/) and [scoring bundle](supplement/stabletext2brick-20261211/scoring-bundle/). This December 11 analysis uses the [official 525-prompt manifest](camera-ready/525test/02-benchmark/manifests/all_525.jsonl) and is separate from the paper's November main benchmark. |
-| Earlier StableText2Brick paired subset | [December 10 benchmark and paired scoring bundle](supplement/stabletext2brick-20261210/). |
+Ruizhe Lu<sup>*</sup>, HuiKai Lin<sup>*</sup>, Zichen Xu<sup>*</sup>, Enze Wu, Shijun Wang, Qian Xiao<br>
+Maynooth University
 
-### Reproduction
+[Dataset](https://huggingface.co/datasets/VergilLLLL/BrickForma-DataSet) · [Model weights](https://huggingface.co/Kyle308666/BrickGPT-Qwen3-1.7B-BrickMore-48) · [Quick start](#quick-start) · [Training](#training) · [Inference](#inference) · [Evaluation](#evaluation)
 
-Run the following from the repository root with Python 3.11+:
+<img src="docs/brickforma/gallery.jpg" width="100%" alt="Voxel shapes, converted assemblies and refined BrickForma outputs across 21 categories">
 
-```sh
-python scripts/recompute_paper_metrics.py
+</div>
+
+**BrickForma** turns a text description into a sequence of LEGO brick placements using a 1.7B-parameter model. A separate refinement step checks how the bricks connect and can rebuild disconnected layouts.
+
+The gallery covers **21 object categories**. Read each group of three from left to right as **voxel shape → converted assembly → refined prediction** for the same category. Colors encode brick dimensions for visualization only.
+
+## Quick start
+
+Generate a bottle, convert its voxels to bricks and verify the exported model. This CPU example requires no checkpoint or dataset. Use Python 3.11.
+
+```bash
+git clone --depth 1 https://github.com/VergiLu/BrickForma.git
+cd BrickForma
+python -m pip install numpy scipy
+python test_pipeline.py
+python algorithms/generate.py bottle --out runs/bottle.json
+python algorithms/assemble_one.py runs/bottle.json --out runs/bottle
 ```
 
-The command recomputes the mean scores, the paired per-level bootstrap intervals, and the model rankings by cohort from the paper CSV. Score inputs, configuration snapshots and pinned environments for rerendering and scoring are in each evaluation bundle. The [evaluation pipeline](Evaluation/pipeline/) implements collision scoring and the three image–text metrics. Each dated bundle supplies its own `setup.sh`, dependency files and launcher. External scorer weights and rendering dependencies are listed in [the evaluation documentation](Evaluation/pipeline/PAPER_EVALUATION_README.md). Archived render manifests are supplied where available. The render cache can be regenerated from the assemblies and the recorded camera settings.
+Open `runs/bottle/model.ldr` in an LDraw viewer. Inspect `report.json` and `validation.json` for coverage and connectivity. Use a fresh output directory for each run. A failed search returns exit code 2 and labels the output as a draft.
 
-With NumPy and Matplotlib installed, `python camera-ready/05-analysis/figure-scripts/render_full_525.py` reproduces the December 11 figures and the per-prompt and summary tables. The four figures show the observed zero-invalid-placement share, overall means, cumulative score distributions and L1–L5 means. Each system's mean uses all 525 prompts. One unscoreable BrickNet output (`ST2B-train-02-C3`) contributes zero to each of the four means. The zero-invalid-placement figure counts measured zeros only. The 525 BrickForma rows use 456 refined exports and 69 raw fallbacks.
+## How BrickForma works
 
-The [static-equilibrium notebook](supplement/equilibrium-20261211/BrickForma_Equilibrium_525_Colab.ipynb) uses the public assembly inputs and the archived gravity source identified in `provenance.json`. The recorded run used SciPy 1.16.3 and HiGHS. The per-layout CSV and summary JSON are included so the paper percentages can also be checked without rerunning the LP.
+[![Eight stages from parametric voxel programs to a predicted brick birdhouse](docs/brickforma/pipeline.jpg)](docs/brickforma/pipeline.jpg)
 
-- [Dataset generators](Train/programs/), [offline voxel-to-brick conversion and audit](Train/algorithms/) and [dataset download tools](Train/tools/).
-- [Paper-comparison refinement entry point](brickmore48_tools/pipeline/refine_comparison.py) and its [recovery script](brickmore48_tools/pipeline/regenerate_comparison_failures.py). With NumPy and SciPy installed, run `python brickmore48_tools/pipeline/refine_comparison.py self-check` for the built-in cover and connectivity check. Use a separate `--out` directory for a fresh run.
-- [Original multi-seed inference and recovery drivers](brickmore48_tools/pipeline/). [The review-batch inference entry point](brickmore48_tools/pipeline/regenerate_review5.py) accepts explicit `--prompts`, `--model`, `--out` and `--seeds` paths or values. The historical diagnostic driver imports `local_brickgpt/run.py` and `local_brickgpt/single_stud_cover.py` from its original inference environment. That dependency snapshot was unavailable in the publication workspace. The paper-comparison refinement implementation linked above is included with its source. See [the historical tool README](brickmore48_tools/README.md) for the original driver roles.
-- [BrickForma checkpoint at the recorded revision](https://huggingface.co/Kyle308666/BrickGPT-Qwen3-1.7B-BrickMore-48/tree/92d1c595f5fe076971cc2633d6844f097a84eef3). The checkpoint is hosted separately.
+1. **Generate shapes.** An LLM writes parametric programs that produce shapes on a 48 × 48 × 48 grid. Each shape receives five descriptions. Symmetry checks identify duplicates.
+2. **Convert voxels into bricks.** The converter tiles each layer with 11 basic brick types. It combines greedy placement with exact-cover search, tackling the most constrained cells first.
+3. **Check connections.** The green path in the birdhouse traces stud contacts through 12 layers. When a layout is disconnected, a global optimization step searches for a connected arrangement.
+4. **Train and predict.** Audited layouts and captions train Qwen3-1.7B with LoRA. The last panel shows a prediction from a new prompt.
 
-### Full dataset
+## Comparing generated assemblies
 
-The complete 80,000-source-model assets are available through the existing releases. This repository includes the [download manifests, index, generation programs and audit reports](Train/datasets/) and retains their SHA-256 references.
+[![Dining table, armchair and birdhouse outputs from BrickForma, BrickGPT and BrickNet at five prompt levels](docs/brickforma/comparison.jpg)](docs/brickforma/comparison.jpg)
 
-- [40,000 source models, first shard](https://github.com/BuShiGeMenn/BrickMore/releases/tag/ai-a-40000-20261010-v2)
-- [40,000 source models, second shard](https://github.com/BuShiGeMenn/BrickMore/releases/tag/ai-b-40000-20261010-v1)
-- [Full derived brick-layout release](https://github.com/BuShiGeMenn/BrickMore/releases/tag/lego-retile-ab-80000-20261013-v1)
-- [Revised piano subset](https://github.com/BuShiGeMenn/BrickMore/releases/tag/lego-piano-b-supported-1905-20261014-v1)
+Each row uses the same prompts across all three systems. Read down the rows to see how changing the description affects the table legs, armrests and roof. BrickForma **before refinement** and [BrickGPT](https://github.com/AvaLovelace1/BrickGPT) appear in yellow. [BrickNet](https://github.com/kulits/BrickNet) retains its original part colors. The camera angle is fixed and each model is scaled individually.
 
-The archived dataset release accounting is **79,298** geometric passes before the piano replacement and **79,301** after it. The camera-ready manuscript and the model card report **79,322** models and **396,610** caption–layout pairs for fine-tuning. A sample-level training manifest tying that count to the downloadable release was unavailable in the publication workspace. The [dataset status record](Train/datasets/CURRENT_DATASET_STATUS.md) documents the archived release calculation.
+On 525 shared prompts, **331 of 525** raw BrickForma drafts (63.0%) had zero invalid placements. After refinement, **525 of 525** passed that check. This measures placement validity. Physical stability requires separate testing.
 
-[ARTIFACTS.tsv](ARTIFACTS.tsv) records the origin and SHA-256 of each copied artifact. The upstream licenses in the vendored snapshots and hosted datasets apply to their respective materials.
+## Training
+
+[train.py](train.py) reconstructs the LoRA recipe from the paper. The original training launcher and split manifest were unavailable. This implementation uses Transformers Trainer, masks prompt tokens and evaluates the full validation split. Exact checkpoint reproduction is unverified.
+
+Prepare UTF-8 JSONL with one record per caption. Each record needs a stable `model_id`, a `caption` string and a `placements` string with one brick per line. The model uses YX dimension order. For example, `1x2 (0,0,0)` spans two studs along X. Coordinates are zero-based with Z pointing up. Keep captions for the same shape under the same ID. The loader splits by model ID with a 90/10 target and seed 42.
+
+```bash
+python -m pip install -r requirements.txt
+python train.py pairs.jsonl --out runs/adapter
+```
+
+The default uses one BF16-capable GPU and eight accumulation steps. For eight GPUs, run `torchrun --nproc_per_node=8 train.py pairs.jsonl --out runs/adapter --accumulate 1`. Both settings target an effective batch size of eight. LoRA uses rank 16, alpha 32 and dropout 0.05 across seven projection layers.
+
+## Inference
+
+Install the root requirements and run [infer.py](infer.py). The default model is the externally hosted merged checkpoint at revision `92d1c595`. To use your own adapter, add `--adapter runs/adapter`.
+
+```bash
+python infer.py --caption "An oval birdhouse with a curved roof and a front entrance." --out runs/house --refine
+python infer.py --sequence runs/house/sequence.txt --out runs/replay --refine --seconds 60
+```
+
+The second command replays the raw sequence without loading a language model. Inspect `audit.json` for placement errors and `normalization.json` for clipping or duplicate occupancy. Successful refinement writes `refined.ldr`. Exact coverage refers to the normalized cells. A failed search produces no refined model.
+
+## Evaluation
+
+| Metric | Implementation | Scoring |
+| --- | --- | --- |
+| Invalid placement rate ↓ | [BrickNet 0.1.0 collision checks](evaluation/structure.py) | Invalid placements divided by part count in LDraw file order |
+| VQAScore ↑ | [Qwen2.5-VL-7B](evaluation/evaluate_paper_images.py) | First-token probability of Yes |
+| PE ↑ | [PE-Core-bigG](evaluation/evaluate_paper_images.py) | Cosine similarity between image and text embeddings |
+| SigLIP2 ↑ | [SigLIP2 giant](evaluation/evaluate_paper_images.py) | Sigmoid of the image-text logit |
+
+The [CPU renderer](evaluation/render.py) produces eight yellow 512 × 512 views at 25° elevation and 45° azimuth intervals. Each image metric takes the best view per prompt and reports the mean across prompts.
+
+Use a separate evaluation environment because training and scoring require different Transformers versions. The commands below use Bash. Meshes and checkpoints are external dependencies.
+
+```bash
+python -m pip install -r evaluation/requirements-cpu.txt -r evaluation/requirements-gpu.txt
+export BRICKNET_DATA="$PWD/Assets"
+python -m bricknet fetch-meshes
+```
+
+Create `manifest.jsonl` with one JSON object per line. Paths are relative to the manifest. For the quick start above, use this record.
+
+```json
+{"sample_id":"bottle_01","caption":"A bottle","ldr":"runs/bottle/model.ldr"}
+```
+
+```bash
+python evaluation/prepare.py manifest.jsonl runs/eval
+python evaluation/structure.py --input runs/eval/inputs.jsonl --out runs/eval/pinv.jsonl
+python evaluation/render.py --input runs/eval/inputs.jsonl --out runs/views
+for metric in vqa pe siglip2; do
+  python evaluation/evaluate_paper_images.py --metric "$metric" --renders runs/views/renders.jsonl --out "runs/eval/$metric.jsonl"
+done
+```
+
+Each metric writes per-sample JSONL and a summary. Check coverage before comparing scores. Add `--dry-run` to the image scorer to validate the view manifest and inspect the pinned revision without loading weights.
+
+## Algorithms
+
+| Stage | Source |
+| --- | --- |
+| Parametric geometry for 21 categories and 48-way symmetry checks | [Geometry](algorithms/geometry.py) · [Canonicalization](algorithms/checks.py) |
+| Greedy tiling, minimum-remaining-values search and export checks | [Assembly](algorithms/assembly_pipeline.py) · [Layer cover](algorithms/layer_cover.py) |
+| Stud connectivity, exact coverage and flow-based optimization | [Refinement](algorithms/refine.py) |
+| Bounded repairs with local additions | [Quality checks](algorithms/quality_core.py) · [Joint cover](algorithms/joint_cover.py) |
+| Static equilibrium under assumed loads | [Gravity audit](algorithms/gravity_audit.py) |
+
+Training data, model weights, experiment outputs and mesh libraries are excluded from this release.

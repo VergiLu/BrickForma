@@ -1,8 +1,0 @@
-{
-  "metric": "siglip2",
-  "samples": 1574,
-  "mean_of_max_scores": 0.11883118178853681,
-  "elapsed_seconds_this_invocation": 584.3807248730009,
-  "peak_allocated_mib": 3612.16064453125,
-  "config_signature": "88b1d7b77abbcf7b6964061e76d782576ba28d8efbc556bd155ed26ea04361dd"
-}
